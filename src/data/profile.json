@@ -53,14 +53,14 @@
     },
     {
       "id": "stars",
-      "value": "786",
+      "value": "787",
       "label": {
         "en": "personal-project stars",
         "zh": "个人项目 Stars"
       },
       "note": {
-        "en": "51.5k across 39 contributed repositories · updated 2026-12-14",
-        "zh": "外部贡献 39 个仓库 · 合计 51.5k Stars · 更新于 2026-12-14"
+        "en": "51.5k across 34 contributed repositories · updated 2026-12-14",
+        "zh": "外部贡献 34 个仓库 · 合计 51.5k Stars · 更新于 2026-12-14"
       }
     },
     {
@@ -481,7 +481,7 @@
       },
       "pinned": true,
       "stars": {
-        "count": 12787,
+        "count": 12790,
         "source": "GitHub",
         "updatedAt": "2026-12-14",
         "repository": "langgptai/LangGPT"
@@ -1343,7 +1343,7 @@
       {
         "repository": "ultraworkers/claw-code",
         "owner": "ultraworkers",
-        "stars": 194517,
+        "stars": 194483,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1355,7 +1355,7 @@
       {
         "repository": "different-ai/openwork",
         "owner": "different-ai",
-        "stars": 24770,
+        "stars": 24776,
         "commitContributions": 0,
         "pullRequestContributions": 2,
         "mergedPullRequestContributions": 0,
@@ -1365,21 +1365,9 @@
         "includedInStars": false
       },
       {
-        "repository": "NevaMind-AI/memU",
-        "owner": "NevaMind-AI",
-        "stars": 14668,
-        "commitContributions": 0,
-        "pullRequestContributions": 1,
-        "mergedPullRequestContributions": 0,
-        "years": [
-          2026
-        ],
-        "includedInStars": false
-      },
-      {
         "repository": "EleutherAI/lm-evaluation-harness",
         "owner": "EleutherAI",
-        "stars": 14667,
+        "stars": 14672,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1389,9 +1377,21 @@
         "includedInStars": false
       },
       {
+        "repository": "NevaMind-AI/memU",
+        "owner": "NevaMind-AI",
+        "stars": 14671,
+        "commitContributions": 0,
+        "pullRequestContributions": 1,
+        "mergedPullRequestContributions": 0,
+        "years": [
+          2026
+        ],
+        "includedInStars": false
+      },
+      {
         "repository": "langgptai/LangGPT",
         "owner": "langgptai",
-        "stars": 12787,
+        "stars": 12790,
         "commitContributions": 5,
         "pullRequestContributions": 4,
         "mergedPullRequestContributions": 3,
@@ -1403,7 +1403,7 @@
       {
         "repository": "dataabc/weiboSpider",
         "owner": "dataabc",
-        "stars": 9777,
+        "stars": 9779,
         "commitContributions": 2,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1415,7 +1415,7 @@
       {
         "repository": "ccfddl/ccf-deadlines",
         "owner": "ccfddl",
-        "stars": 9638,
+        "stars": 9643,
         "commitContributions": 1,
         "pullRequestContributions": 2,
         "mergedPullRequestContributions": 1,
@@ -1428,7 +1428,7 @@
       {
         "repository": "open-compass/opencompass",
         "owner": "open-compass",
-        "stars": 7691,
+        "stars": 7692,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1476,7 +1476,7 @@
       {
         "repository": "emeryberger/CSrankings",
         "owner": "emeryberger",
-        "stars": 3232,
+        "stars": 3233,
         "commitContributions": 10,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1500,7 +1500,7 @@
       {
         "repository": "exsinger-hub/Sivia",
         "owner": "exsinger-hub",
-        "stars": 417,
+        "stars": 419,
         "commitContributions": 0,
         "pullRequestContributions": 3,
         "mergedPullRequestContributions": 0,
@@ -1689,18 +1689,6 @@
         "includedInStars": true
       },
       {
-        "repository": "amiyaAsia/amiya-app",
-        "owner": "amiyaAsia",
-        "stars": 0,
-        "commitContributions": 0,
-        "pullRequestContributions": 0,
-        "mergedPullRequestContributions": 29,
-        "years": [
-          2026
-        ],
-        "includedInStars": true
-      },
-      {
         "repository": "amiyaAsia/embodied-care-demo",
         "owner": "amiyaAsia",
         "stars": 0,
@@ -1713,36 +1701,12 @@
         "includedInStars": true
       },
       {
-        "repository": "amiyaAsia/somnos-ai",
-        "owner": "amiyaAsia",
-        "stars": 0,
-        "commitContributions": 0,
-        "pullRequestContributions": 0,
-        "mergedPullRequestContributions": 1,
-        "years": [
-          2026
-        ],
-        "includedInStars": true
-      },
-      {
         "repository": "ContiAI/ContiAI-Paper_template",
         "owner": "ContiAI",
         "stars": 0,
         "commitContributions": 2,
         "pullRequestContributions": 0,
         "mergedPullRequestContributions": 0,
-        "years": [
-          2025
-        ],
-        "includedInStars": true
-      },
-      {
-        "repository": "ContiAI/DBS_Exploration",
-        "owner": "ContiAI",
-        "stars": 0,
-        "commitContributions": 0,
-        "pullRequestContributions": 0,
-        "mergedPullRequestContributions": 5,
         "years": [
           2025
         ],
@@ -1887,30 +1851,6 @@
         "commitContributions": 10,
         "pullRequestContributions": 0,
         "mergedPullRequestContributions": 0,
-        "years": [
-          2023
-        ],
-        "includedInStars": true
-      },
-      {
-        "repository": "Qiusuo-AI/QiusuoAI_Communication",
-        "owner": "Qiusuo-AI",
-        "stars": 0,
-        "commitContributions": 0,
-        "pullRequestContributions": 0,
-        "mergedPullRequestContributions": 1,
-        "years": [
-          2023
-        ],
-        "includedInStars": true
-      },
-      {
-        "repository": "Qiusuo-AI/QiusuoAI_Projects",
-        "owner": "Qiusuo-AI",
-        "stars": 0,
-        "commitContributions": 0,
-        "pullRequestContributions": 0,
-        "mergedPullRequestContributions": 1,
         "years": [
           2023
         ],
