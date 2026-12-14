@@ -706,6 +706,17 @@
   ],
   "awards": [
     {
+      "id": "liaosu-graduate-student-prize-2026",
+      "year": "2026",
+      "title": {
+        "en": "First Prize for Oral Presentation",
+        "zh": "口头报告一等奖"
+      },
+      "event": "辽苏研究生学术创新论坛 · 辽宁省教育厅",
+      "url": "",
+      "pinned": true
+    },
+    {
       "id": "trae-solo-2026",
       "year": "2026",
       "title": {
