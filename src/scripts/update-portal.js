@@ -82,6 +82,23 @@ const passwordFeedback = byId("password-feedback");
 const passwordSaveButton = byId("password-save-button");
 const passwordCancelButton = byId("password-cancel-button");
 const protectedPageIds = new Set(["publications", "funding", "experience", "awards", "service", "news"]);
+const THEMES = [
+  {
+    id: "minimal",
+    title: "Minimal · 简洁风格",
+    description: "简洁留白、克制排版与柔和层次，聚焦阅读体验。",
+  },
+  {
+    id: "editorial",
+    title: "Editorial · 经典档案风格",
+    description: "暖调纸面质感、高对比衬线标题与结构化区块。",
+  },
+];
+const validThemeIds = new Set(THEMES.map((theme) => theme.id));
+const normalizeTheme = (value) => (validThemeIds.has(value) ? value : "minimal");
+const applyEditorTheme = (value) => {
+  document.documentElement.dataset.theme = normalizeTheme(value);
+};
 
 const sectionConfigs = {
   publications: {
@@ -346,13 +363,14 @@ const sectionConfigs = {
     },
   },
   profile: {
-    label: "主页信息 / Profile",
+    label: "主页与风格 / Profile & Theme",
     plural: "主页信息",
     document: "profile",
     collection: "__profile__",
     addLabel: "",
     searchable: false,
     fields: [
+      { key: "theme", label: "页面风格 / Visual theme", hint: "切换全站模板视觉风格，可先预览再发布", type: "theme", required: true, wide: true },
       { key: "name", label: "英文姓名", required: true },
       { key: "nameZh", label: "中文姓名", required: true },
       { key: "pronunciation", label: "英文称呼 / Pronunciation" },
@@ -795,6 +813,92 @@ function currentConfig() {
 }
 
 function createField(field, item) {
+  const value = getPath(item, field.key);
+
+  if (field.type === "theme") {
+    const activeTheme = normalizeTheme(value);
+    const wrapper = document.createElement("div");
+    wrapper.className = "portal-field portal-field--wide portal-field--theme";
+
+    const header = document.createElement("div");
+    header.className = "portal-theme-header";
+    const title = document.createElement("span");
+    title.textContent = field.label;
+    if (field.hint) {
+      const hint = document.createElement("small");
+      hint.textContent = field.hint;
+      title.append(" ", hint);
+    }
+    const previewLink = document.createElement("a");
+    previewLink.className = "portal-theme-preview";
+    previewLink.target = "_blank";
+    previewLink.rel = "noreferrer";
+    previewLink.href = `/?theme=${activeTheme}`;
+    previewLink.textContent = "预览首页效果 ↗";
+    header.append(title, previewLink);
+
+    const hiddenInput = document.createElement("input");
+    hiddenInput.type = "hidden";
+    hiddenInput.value = activeTheme;
+    hiddenInput.dataset.fieldKey = field.key;
+    hiddenInput.dataset.fieldType = "theme";
+
+    const grid = document.createElement("div");
+    grid.className = "portal-theme-grid";
+    grid.setAttribute("role", "radiogroup");
+    grid.setAttribute("aria-label", field.label);
+
+    const cards = [];
+    for (const theme of THEMES) {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = `portal-theme-card${theme.id === activeTheme ? " is-active" : ""}`;
+      card.dataset.themeOption = theme.id;
+      card.setAttribute("role", "radio");
+      card.setAttribute("aria-checked", String(theme.id === activeTheme));
+
+      const swatch = document.createElement("span");
+      swatch.className = `portal-theme-swatch portal-theme-swatch--${theme.id}`;
+      swatch.setAttribute("aria-hidden", "true");
+      const lines = document.createElement("span");
+      lines.className = "portal-theme-swatch__lines";
+      lines.append(document.createElement("i"), document.createElement("i"), document.createElement("i"));
+      const box = document.createElement("span");
+      box.className = "portal-theme-swatch__box";
+      swatch.append(lines, box);
+
+      const cardHead = document.createElement("span");
+      cardHead.className = "portal-theme-card__head";
+      const name = document.createElement("strong");
+      name.textContent = theme.title;
+      const badge = document.createElement("span");
+      badge.className = "portal-theme-card__badge";
+      badge.textContent = "已选";
+      cardHead.append(name, badge);
+
+      const desc = document.createElement("p");
+      desc.textContent = theme.description;
+
+      card.append(swatch, cardHead, desc);
+      card.addEventListener("click", () => {
+        hiddenInput.value = theme.id;
+        previewLink.href = `/?theme=${theme.id}`;
+        applyEditorTheme(theme.id);
+        for (const candidate of cards) {
+          const selected = candidate.dataset.themeOption === theme.id;
+          candidate.classList.toggle("is-active", selected);
+          candidate.setAttribute("aria-checked", String(selected));
+        }
+        setDirty(true);
+      });
+      cards.push(card);
+      grid.append(card);
+    }
+
+    wrapper.append(header, hiddenInput, grid);
+    return wrapper;
+  }
+
   const label = document.createElement("label");
   label.className = `portal-field${field.wide ? " portal-field--wide" : ""}${field.type === "checkbox" ? " portal-field--checkbox" : ""}`;
 
@@ -807,7 +911,6 @@ function createField(field, item) {
   }
   label.append(title);
 
-  const value = getPath(item, field.key);
   let input;
   if (field.type === "textarea") {
     input = document.createElement("textarea");
@@ -866,6 +969,7 @@ function closeForm(force = false) {
   state.creating = false;
   contentForm.hidden = true;
   emptyState.hidden = false;
+  if (state.documents.profile) applyEditorTheme(state.documents.profile.theme);
   setDirty(false);
   renderList();
   return true;
@@ -1259,6 +1363,7 @@ function renderAccount(user) {
 
 async function enterEditor(user, message) {
   await loadAllDocuments();
+  applyEditorTheme(state.documents.profile?.theme);
   state.user = user;
   renderAccount(user);
   authPanel.hidden = true;

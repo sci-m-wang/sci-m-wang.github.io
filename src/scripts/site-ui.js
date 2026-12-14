@@ -1,5 +1,22 @@
 const root = document.documentElement;
 const languageToggle = document.querySelector("[data-language-toggle]");
+const validThemes = new Set(["minimal", "editorial"]);
+const requestedTheme = new URL(window.location.href).searchParams.get("theme");
+if (requestedTheme && validThemes.has(requestedTheme)) {
+  root.dataset.theme = requestedTheme;
+  for (const link of document.querySelectorAll('a[href^="/"]')) {
+    const rawHref = link.getAttribute("href") || "";
+    if (rawHref.startsWith("//") || /\.(pdf|png|jpe?g|svg|html)(\?|$)/i.test(rawHref)) continue;
+    try {
+      const target = new URL(link.href, window.location.origin);
+      if (target.origin !== window.location.origin) continue;
+      target.searchParams.set("theme", requestedTheme);
+      link.href = `${target.pathname}${target.search}${target.hash}`;
+    } catch {
+      // Ignore malformed hrefs.
+    }
+  }
+}
 
 function setLanguage(language) {
   root.dataset.language = language;

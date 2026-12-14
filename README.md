@@ -7,7 +7,8 @@ A from-scratch academic homepage for [sci-m-wang.github.io](https://sci-m-wang.g
 ## What is included
 
 - Responsive bilingual interface (English / 中文)
-- Restrained academic visual system with accessible, reduced-motion-aware interaction
+- Clean minimalist academic visual system (`minimal`) with an optional classic archival style (`editorial`), switchable directly inside `/update/`
+- Accessible, reduced-motion-aware interaction
 - Filterable publication archive with per-paper citation counts, detail dialogs, and pinned work
 - Dedicated awards archive with a pinned recognition area
 - Dedicated Funding & Projects, Experience, Talks & Service, and News & Media pages

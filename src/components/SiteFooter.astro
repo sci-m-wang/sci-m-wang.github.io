@@ -4,29 +4,31 @@ import { profile } from "../data/content";
 ---
 
 <footer class="site-footer" id="contact">
-  <div class="site-footer__lead">
-    <div>
-      <p class="eyebrow"><span class="lang lang--en">Contact</span><span class="lang lang--zh">联系</span></p>
-      <LocalText en="Research conversations are welcome." zh="欢迎交流研究想法。" as="p" class="site-footer__invitation" />
+  <div class="site-footer__inner">
+    <div class="site-footer__lead">
+      <div>
+        <p class="eyebrow"><LocalText en="Contact" zh="联系" /></p>
+        <LocalText en="Research conversations are welcome." zh="欢迎交流研究想法。" as="p" class="site-footer__invitation" />
+      </div>
+      <a href={`mailto:${profile.email}`}>{profile.email} ↗</a>
     </div>
-    <a href={`mailto:${profile.email}`}>{profile.email} ↗</a>
-  </div>
-  <div class="site-footer__links">
-    <a href={profile.links.scholar} target="_blank" rel="noreferrer">Scholar ↗</a>
-    <a href={profile.links.github} target="_blank" rel="noreferrer">GitHub ↗</a>
-    <a href={profile.links.orcid} target="_blank" rel="noreferrer">ORCID ↗</a>
-    <a
-      href={profile.links.cv.en}
-      data-localized-href
-      data-href-en={profile.links.cv.en}
-      data-href-zh={profile.links.cv.zh}
-      target="_blank"
-    >CV ↓</a>
-    <a href="/update/"><span class="lang lang--en">Update information</span><span class="lang lang--zh">更新资料</span> ↗</a>
-  </div>
-  <div class="site-footer__base">
-    <p>© {new Date().getFullYear()} Ming Wang / 王明</p>
-    <p><span class="lang lang--en">Built as a living research archive.</span><span class="lang lang--zh">一份持续生长的研究档案。</span></p>
-    <a href="#top">Back to top ↑</a>
+    <div class="site-footer__links">
+      {profile.links.scholar && <a href={profile.links.scholar} target="_blank" rel="noreferrer">Scholar ↗</a>}
+      {profile.links.github && <a href={profile.links.github} target="_blank" rel="noreferrer">GitHub ↗</a>}
+      {profile.links.orcid && <a href={profile.links.orcid} target="_blank" rel="noreferrer">ORCID ↗</a>}
+      <a
+        href={profile.links.cv.en}
+        data-localized-href
+        data-href-en={profile.links.cv.en}
+        data-href-zh={profile.links.cv.zh}
+        target="_blank"
+      ><LocalText en="Curriculum Vitae ↓" zh="学术简历 ↓" /></a>
+      <a href="/update/"><LocalText en="Update information" zh="更新资料" /> ↗</a>
+    </div>
+    <div class="site-footer__base">
+      <p>© {new Date().getFullYear()} {profile.name} / {profile.nameZh}</p>
+      <p><LocalText en="Built as a living research archive." zh="一份持续生长的研究档案。" /></p>
+      <a href="#top"><LocalText en="Back to top ↑" zh="回到顶部 ↑" /></a>
+    </div>
   </div>
 </footer>

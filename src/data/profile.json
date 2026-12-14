@@ -1,4 +1,5 @@
 {
+  "theme": "minimal",
   "name": "Ming Wang",
   "nameZh": "王明",
   "pronunciation": "Mingle",
@@ -11,55 +12,60 @@
     "zh": "理解我们正在创造的心智。"
   },
   "kicker": {
-    "en": "Machine Psychology · Human–AI Alignment",
-    "zh": "机器心理学 · 人机心智对齐"
+    "en": "Machine Psychology · Human-AI Alignment · AI-Driven Mental Health",
+    "zh": "机器心理学 · 人机心智对齐 · 智能驱动心理健康"
   },
   "bio": {
-    "en": "I am a joint-training Ph.D. candidate at Northeastern University and Singapore Management University. My research turns theories of mind, personality, and cognition into computational methods for measuring, simulating, and aligning intelligent systems.",
-    "zh": "我是东北大学与新加坡管理大学联合培养博士生。我的研究将心智、人格与认知理论转化为可计算的方法，用于测量、模拟与对齐智能系统。"
+    "en": "I am a Ph.D. candidate in Computer Science at Northeastern University, following a joint-training doctoral visit at Singapore Management University (2025 to 2026). My research turns psychological and cognitive theory into computational methods for measuring, simulating, and aligning language-model agents, with applications in AI-driven mental health.",
+    "zh": "东北大学计算机科学博士研究生，2025 至 2026 年在新加坡管理大学完成联合培养访问。我的研究将心理与认知理论转化为可计算的方法，用于测量、模拟与对齐大语言模型智能体，并探索人工智能在心理健康领域的应用。"
   },
   "email": "sci.m.wang@gmail.com",
   "location": {
-    "en": "Singapore",
-    "zh": "新加坡"
+    "en": "Shenyang, China",
+    "zh": "中国 · 沈阳"
   },
+  "coordinates": {
+    "latitude": "41°48′N",
+    "longitude": "123°26′E"
+  },
+  "portraitYear": "2026",
   "links": {
     "scholar": "https://scholar.google.com/citations?user=dcqk_mMAAAAJ",
     "github": "https://github.com/sci-m-wang",
     "orcid": "https://orcid.org/0000-0001-8406-5677",
     "cv": {
-      "en": "/cv/Ming_Wang_CV_en.pdf?v=20260902-1",
-      "zh": "/cv/Ming_Wang_CV_zh.pdf?v=20260902-1"
+      "en": "/cv/Ming_Wang_CV_en.pdf?v=20261208-1",
+      "zh": "/cv/Ming_Wang_CV_zh.pdf?v=20261208-1"
     }
   },
   "metrics": [
     {
       "id": "citations",
-      "value": "660",
+      "value": "940",
       "label": {
         "en": "Google Scholar citations",
         "zh": "Google Scholar 引用"
       },
       "note": {
-        "en": "h-index 8 · i10-index 7 · updated 2026-07-20",
-        "zh": "h-index 8 · i10-index 7 · 更新于 2026-07-20"
+        "en": "h-index 9 · i10-index 9 · updated 2026-12-14",
+        "zh": "h-index 9 · i10-index 9 · 更新于 2026-12-14"
       }
     },
     {
       "id": "stars",
-      "value": "784",
+      "value": "786",
       "label": {
         "en": "personal-project stars",
         "zh": "个人项目 Stars"
       },
       "note": {
-        "en": "51.4k across 34 contributed repositories · updated 2026-12-07",
-        "zh": "外部贡献 34 个仓库 · 合计 51.4k Stars · 更新于 2026-12-07"
+        "en": "51.5k across 39 contributed repositories · updated 2026-12-14",
+        "zh": "外部贡献 39 个仓库 · 合计 51.5k Stars · 更新于 2026-12-14"
       }
     },
     {
       "id": "funding",
-      "value": "≈¥400k",
+      "value": "≈¥500k",
       "label": {
         "en": "research funding involved",
         "zh": "累计参与科研经费"
@@ -72,24 +78,24 @@
   ],
   "affiliations": [
     {
-      "name": "Singapore Management University",
-      "nameZh": "新加坡管理大学",
-      "role": {
-        "en": "Visiting / Joint-training Ph.D. Student",
-        "zh": "联合培养 / 访问博士生"
-      },
-      "period": "2025.09 — Present",
-      "url": "https://www.smu.edu.sg/"
-    },
-    {
       "name": "Northeastern University",
       "nameZh": "东北大学",
       "role": {
         "en": "Ph.D. Candidate, Computer Science",
         "zh": "计算机科学博士研究生"
       },
-      "period": "2022.09 — Present",
+      "period": "2022.09 - Present",
       "url": "https://www.neu.edu.cn/"
+    },
+    {
+      "name": "Singapore Management University",
+      "nameZh": "新加坡管理大学",
+      "role": {
+        "en": "Joint-training / Visiting Ph.D. Student",
+        "zh": "联合培养 / 访问博士生"
+      },
+      "period": "2025.09 - 2026.09",
+      "url": "https://www.smu.edu.sg/"
     }
   ],
   "advisors": [
@@ -142,17 +148,17 @@
     {
       "index": "03",
       "title": {
-        "en": "Alignment, evaluation & agent systems",
-        "zh": "对齐、评测与智能体系统"
+        "en": "Alignment, evaluation & mental health AI",
+        "zh": "人机对齐、评测与心理健康智能"
       },
       "description": {
-        "en": "Design evaluations and multi-agent systems that keep capability, safety, and human goals in view together.",
-        "zh": "设计兼顾能力、安全与人类目标的评测方法和多智能体系统。"
+        "en": "Design evaluations and multi-agent systems that keep capability, safety, and human well-being in view together.",
+        "zh": "设计兼顾能力、安全与人类福祉的评测方法和多智能体系统。"
       },
       "keywords": [
-        "human–AI alignment",
+        "human-AI alignment",
         "evaluation",
-        "multi-agent systems"
+        "mental health AI"
       ]
     }
   ],
@@ -169,7 +175,8 @@
         "en": "A generative projective-testing paradigm that reveals latent psychological tendencies through model-produced material instead of asking models to describe themselves.",
         "zh": "通过模型生成的投射材料揭示潜在心理倾向，摆脱对模型自我描述的依赖。"
       },
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&citation_for_view=dcqk_mMAAAAJ:ZeXyd9-uunAC",
+      "url": "https://aclanthology.org/2026.acl-long.1901/",
+      "code": "https://github.com/sci-m-wang/GenPT",
       "tone": "cobalt"
     },
     {
@@ -207,14 +214,14 @@
   "education": [
     {
       "degree": {
-        "en": "Visiting / Joint-training Ph.D. Student",
+        "en": "Joint-training / Visiting Ph.D. Student",
         "zh": "联合培养 / 访问博士生"
       },
       "school": "Singapore Management University",
       "schoolZh": "新加坡管理大学",
-      "period": "2025.09 — Present",
+      "period": "2025.09 - 2026.09",
       "detail": {
-        "en": "Computer Science · Advisors: Ee-Peng Lim and Fiona Fui-Hoon Nah",
+        "en": "Computer Science · Co-advisors: Ee-Peng Lim and Fiona Fui-Hoon Nah",
         "zh": "计算机科学 · 合作导师：Ee-Peng Lim、Fiona Fui-Hoon Nah"
       }
     },
@@ -225,10 +232,10 @@
       },
       "school": "Northeastern University",
       "schoolZh": "东北大学",
-      "period": "2022.09 — Present",
+      "period": "2022.09 - Present",
       "detail": {
-        "en": "Computer Science · Advisor: Daling Wang · Outstanding Graduate Student (2024)",
-        "zh": "计算机科学 · 导师：王大玲 · 优秀研究生（2024）"
+        "en": "Computer Science and Technology · Advisor: Daling Wang · Outstanding Graduate Student (2024)",
+        "zh": "计算机科学与技术 · 导师：王大玲 · 优秀研究生（2024）"
       }
     },
     {
@@ -238,7 +245,7 @@
       },
       "school": "Northeastern University",
       "schoolZh": "东北大学",
-      "period": "2020.09 — 2022.06",
+      "period": "2020.09 - 2022.06",
       "detail": {
         "en": "Natural language processing, explainable AI, and affective computing",
         "zh": "自然语言处理、可解释人工智能与情感计算"
@@ -251,7 +258,7 @@
       },
       "school": "Harbin Engineering University",
       "schoolZh": "哈尔滨工程大学",
-      "period": "2016.09 — 2020.06",
+      "period": "2016.09 - 2020.06",
       "detail": {
         "en": "Computer science and engineering",
         "zh": "计算机科学与工程"
@@ -260,39 +267,20 @@
   ],
   "experience": [
     {
-      "id": "intern-camp-internship",
-      "type": "exchange",
-      "period": {
-        "en": "2024.06--2025.08",
-        "zh": "2024.06--2025.08"
-      },
-      "title": {
-        "en": "Tutor, Intern LLM Camp",
-        "zh": "书生大模型实战营 · 讲师"
-      },
-      "organization": "Shanghai AI Lab",
-      "organizationZh": "上海人工智能实验室",
-      "description": {
-        "en": "Teach courses such as Prompt Engineering and SFT; organize evaluations for the paper classification and formula recognition challenge in the Prompt and SFT tracks.",
-        "zh": "讲授提示工程、SFT 等课程；组织论文分类、公式识别挑战赛 Prompt 与 SFT 赛道评测。"
-      },
-      "url": "https://www.bilibili.com/video/BV1cU411S7iV?vd_source=54e34d9ef46a13fcbdf73900074a38d9"
-    },
-    {
       "id": "smu-joint-phd",
       "type": "education",
       "period": {
-        "en": "2025.09 — Present",
-        "zh": "2025.09 — 至今"
+        "en": "2025.09 - 2026.09",
+        "zh": "2025.09 - 2026.09"
       },
       "title": {
-        "en": "Visiting Research Graduate Student (PhD)",
+        "en": "Joint-training / Visiting Ph.D. Student",
         "zh": "联合培养博士生"
       },
       "organization": "Singapore Management University",
       "organizationZh": "新加坡管理大学",
       "description": {
-        "en": "Computer Science · Advisors: Ee-Peng Lim and Fiona Fui-Hoon Nah",
+        "en": "Computer Science · Co-advisors: Ee-Peng Lim and Fiona Fui-Hoon Nah",
         "zh": "计算机科学 · 合作导师：Ee-Peng Lim、Fiona Fui-Hoon Nah"
       },
       "url": "https://www.smu.edu.sg/"
@@ -301,8 +289,8 @@
       "id": "neu-phd",
       "type": "education",
       "period": {
-        "en": "2022.09 — Present",
-        "zh": "2022.09 — 至今"
+        "en": "2022.09 - Present",
+        "zh": "2022.09 - 至今"
       },
       "title": {
         "en": "Ph.D. Candidate",
@@ -311,8 +299,8 @@
       "organization": "Northeastern University",
       "organizationZh": "东北大学",
       "description": {
-        "en": "Computer Science · Advisor: Daling Wang",
-        "zh": "计算机科学 · 导师：王大玲"
+        "en": "Computer Science and Technology · Advisor: Daling Wang",
+        "zh": "计算机科学与技术 · 导师：王大玲"
       },
       "url": "https://www.neu.edu.cn/"
     },
@@ -320,8 +308,8 @@
       "id": "neu-master",
       "type": "education",
       "period": {
-        "en": "2020.09 — 2022.06",
-        "zh": "2020.09 — 2022.06"
+        "en": "2020.09 - 2022.06",
+        "zh": "2020.09 - 2022.06"
       },
       "title": {
         "en": "M.S. in Computer Science",
@@ -339,8 +327,8 @@
       "id": "heu-bachelor",
       "type": "education",
       "period": {
-        "en": "2016.09 — 2020.06",
-        "zh": "2016.09 — 2020.06"
+        "en": "2016.09 - 2020.06",
+        "zh": "2016.09 - 2020.06"
       },
       "title": {
         "en": "B.S. in Computer Science",
@@ -353,6 +341,44 @@
         "zh": "计算机科学与工程"
       },
       "url": "https://www.hrbeu.edu.cn/"
+    },
+    {
+      "id": "intern-camp-internship",
+      "type": "exchange",
+      "period": {
+        "en": "2024.06 - 2025.08",
+        "zh": "2024.06 - 2025.08"
+      },
+      "title": {
+        "en": "Instructor, InternLM Practical Camp",
+        "zh": "书生大模型实战营 · 讲师"
+      },
+      "organization": "Shanghai AI Lab",
+      "organizationZh": "上海人工智能实验室",
+      "description": {
+        "en": "Taught LLM courses on prompt engineering and SFT, and organized Prompt and SFT evaluation tracks for paper classification and formula recognition.",
+        "zh": "讲授提示工程与 SFT 等大模型课程，并组织论文分类与公式识别挑战赛的 Prompt 和 SFT 赛道评测。"
+      },
+      "url": "https://www.bilibili.com/video/BV1cU411S7iV?vd_source=54e34d9ef46a13fcbdf73900074a38d9"
+    },
+    {
+      "id": "lyihub-internship",
+      "type": "exchange",
+      "period": {
+        "en": "2024.05 - 2024.08",
+        "zh": "2024.05 - 2024.08"
+      },
+      "title": {
+        "en": "LLM Application Evaluation Intern",
+        "zh": "大语言模型应用评测实习生"
+      },
+      "organization": "LYIHub (Shenzhen Youyi Technology Media Co., Ltd.)",
+      "organizationZh": "深圳市有亦科技传媒有限公司",
+      "description": {
+        "en": "Evaluated LLM applications, focusing on retrieval-oriented evaluation benchmarks and tasks.",
+        "zh": "参与大语言模型应用评测，主要负责构建检索相关的评测任务。"
+      },
+      "url": "https://lyihub.com/"
     },
     {
       "id": "iflytek-spark-camp",
@@ -368,46 +394,27 @@
       "organization": "iFLYTEK",
       "organizationZh": "科大讯飞",
       "description": {
-        "en": "Designed an LLM legal-capability benchmark and developed a civil-complaint generation prototype with SparkDesk.",
-        "zh": "设计大语言模型司法能力评测 Benchmark，并开发基于星火认知大模型的民事诉讼状生成系统。"
+        "en": "Designed an LLM legal-capability benchmark and built a civil-complaint generation prototype on SparkDesk.",
+        "zh": "设计大语言模型司法能力评测基准，并开发基于星火认知大模型的民事诉讼状生成原型。"
       },
       "url": "https://www.iflytek.com/"
-    },
-    {
-      "id": "lyihub-internship",
-      "type": "exchange",
-      "period": {
-        "en": "2024.05 -- 2024.08",
-        "zh": "2024.05 -- 2024.08"
-      },
-      "title": {
-        "en": "Large Language Model Evaluation Intern",
-        "zh": "大语言模型应用评测实习生"
-      },
-      "organization": "深圳市有亦科技传媒有限公司",
-      "organizationZh": "Shenzhen Youyi Technology Media Co., Ltd.",
-      "description": {
-        "en": "Evaluated LLM-based applications, with a focus on constructing retrieval-related evaluation tasks.",
-        "zh": "参与大语言模型应用评测，主要负责构建检索相关的评测任务。"
-      },
-      "url": "https://lyihub.com/"
     }
   ],
   "funding": [
     {
       "id": "psy-multimodal-clark",
       "role": {
-        "en": "Core Participants",
+        "en": "Core Participant",
         "zh": "主要参与人"
       },
       "displayTitle": "基于多模态数据的大学生心理问题动态预警体系构建",
       "title": {
-        "en": "",
-        "zh": ""
+        "en": "Dynamic Early-Warning System for College Students' Mental Health Based on Multimodal Data",
+        "zh": "基于多模态数据的大学生心理问题动态预警体系构建"
       },
-      "funder": "辽宁省教育科学规划专项课题 - 学校体卫艺工作",
+      "funder": "辽宁省教育科学规划专项课题 · 学校体卫艺工作",
       "amount": "",
-      "period": "2026 -- 2028"
+      "period": "2026 - 2028"
     },
     {
       "id": "fire-case-inquery",
@@ -417,10 +424,10 @@
       },
       "displayTitle": "基于多智能体的火灾调查智能辅助询问系统研发",
       "title": {
-        "en": "",
-        "zh": ""
+        "en": "Multi-Agent Intelligent Interview Assistance for Fire Investigation",
+        "zh": "基于多智能体的火灾调查智能辅助询问系统研发"
       },
-      "funder": "辽宁省科技计划联合计划（自然科学基金-面上项目）子课题",
+      "funder": "辽宁省科技计划联合计划（自然科学基金面上项目）子课题",
       "amount": "¥26,000",
       "period": "2026"
     },
@@ -430,14 +437,14 @@
         "en": "Technical Lead",
         "zh": "技术负责人"
       },
-      "displayTitle": "Building Reflection Competencies for Human–AI Collaboration: A Multi-Agent Training System",
+      "displayTitle": "Building Reflection Competencies for Human-AI Collaboration: A Multi-Agent Training System",
       "title": {
-        "en": "Building Reflection Competencies for Human–AI Collaboration: A Multi-Agent Training System",
+        "en": "Building Reflection Competencies for Human-AI Collaboration: A Multi-Agent Training System",
         "zh": "面向人机协作反思能力的多智能体训练系统"
       },
       "funder": "Resilient Workforces Institute Grant",
       "amount": "S$70,000",
-      "period": "2025 — Present"
+      "period": "2025 - Present"
     },
     {
       "id": "fire-investigation",
@@ -450,9 +457,9 @@
         "en": "LLM-based Digital Case-file Management for Fire Investigation",
         "zh": "基于大型语言模型的火灾调查数字化智能案卷管理系统"
       },
-      "funder": "中央公益性研究所基本科研业务费项目(子课题)",
-      "amount": "20,000",
-      "period": "2025 -- 2026"
+      "funder": "中央公益性研究所基本科研业务费项目（子课题）",
+      "amount": "¥20,000",
+      "period": "2025 - 2026"
     }
   ],
   "projects": [
@@ -465,8 +472,8 @@
       },
       "period": "",
       "description": {
-        "en": "A personified structural prompt framework inspired by reusable, object-oriented programming design. Contributed to its theoretical system and paper writing.",
-        "zh": "受可复用、面向对象程序设计启发的人格化结构化提示框架；参与理论体系完善与论文写作。"
+        "en": "A structured prompt framework inspired by reusable, object-oriented programming design. Contributed to its theoretical system and paper writing.",
+        "zh": "受可复用与面向对象程序设计启发的结构化提示框架，参与理论体系完善与论文写作。"
       },
       "links": {
         "paper": "https://arxiv.org/abs/2402.16929",
@@ -474,10 +481,58 @@
       },
       "pinned": true,
       "stars": {
-        "count": 12778,
+        "count": 12787,
         "source": "GitHub",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-14",
         "repository": "langgptai/LangGPT"
+      }
+    },
+    {
+      "id": "opence",
+      "title": "OpenCE: Open Context Engineering Toolkit",
+      "role": {
+        "en": "Creator & Maintainer",
+        "zh": "项目发起人与维护者"
+      },
+      "period": "",
+      "description": {
+        "en": "An open-source LLM context-engineering toolkit for implementing, evaluating, and combining RAG, ACE, and compression workflows.",
+        "zh": "面向 RAG、ACE 与上下文压缩等工作流的 LLM 上下文工程开源工具集。"
+      },
+      "links": {
+        "paper": "",
+        "code": "https://github.com/sci-m-wang/OpenCE"
+      },
+      "pinned": true,
+      "stars": {
+        "count": 335,
+        "source": "GitHub",
+        "updatedAt": "2026-12-14",
+        "repository": "sci-m-wang/OpenCE"
+      }
+    },
+    {
+      "id": "annaagent-project",
+      "title": "AnnaAgent: Dynamic Counseling Seeker Simulation System",
+      "role": {
+        "en": "Project Lead",
+        "zh": "项目负责人"
+      },
+      "period": "",
+      "description": {
+        "en": "A dynamic evolution agent architecture with multi-session tertiary memory for realistic psychological counseling seeker simulation.",
+        "zh": "融合情绪调制与多会话三级记忆的动态来访者模拟智能体系统。"
+      },
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.00551",
+        "code": "https://github.com/sci-m-wang/AnnaAgent"
+      },
+      "pinned": true,
+      "stars": {
+        "count": 101,
+        "source": "GitHub",
+        "updatedAt": "2026-12-14",
+        "repository": "sci-m-wang/AnnaAgent"
       }
     },
     {
@@ -496,12 +551,84 @@
         "paper": "https://arxiv.org/abs/2409.13449",
         "code": "https://github.com/langgptai/Minstrel"
       },
-      "pinned": true,
+      "pinned": false,
       "stars": {
         "count": 151,
         "source": "GitHub",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-14",
         "repository": "langgptai/Minstrel"
+      }
+    },
+    {
+      "id": "desk-ix",
+      "title": "Desk-IX",
+      "role": {
+        "en": "Core Developer",
+        "zh": "核心开发者"
+      },
+      "period": "",
+      "description": {
+        "en": "A lightweight personal agent system with persistent memory, scheduling, and controlled tool use.",
+        "zh": "融合持久记忆、日程规划与受控工具调用能力的轻量级个人智能体系统。"
+      },
+      "links": {
+        "paper": "",
+        "code": "https://github.com/kinamind/Desk-IX"
+      },
+      "pinned": false,
+      "stars": {
+        "count": 0,
+        "source": "GitHub",
+        "updatedAt": "2026-12-14",
+        "repository": "kinamind/Desk-IX"
+      }
+    },
+    {
+      "id": "annapod",
+      "title": "AnnaPod",
+      "role": {
+        "en": "Founder & Organizer",
+        "zh": "发起人与组织者"
+      },
+      "period": "",
+      "description": {
+        "en": "A training platform for peer counselors built on AnnaAgent, combining virtual seekers, supervision, and theory reinforcement across three consecutive university competitions.",
+        "zh": "基于 AnnaAgent 构建的朋辈心理咨询师培训平台，整合虚拟来访者、督导与理论强化，已连续服务三届东北大学朋辈心理辅导技能大赛。"
+      },
+      "links": {
+        "paper": "",
+        "code": "https://github.com/kinamind/annapod"
+      },
+      "pinned": false,
+      "stars": {
+        "count": 0,
+        "source": "GitHub",
+        "updatedAt": "2026-12-14",
+        "repository": "kinamind/annapod"
+      }
+    },
+    {
+      "id": "live-vitae",
+      "title": "Live Vitae",
+      "role": {
+        "en": "Creator",
+        "zh": "作者"
+      },
+      "period": "",
+      "description": {
+        "en": "A bilingual, data-driven academic homepage template with a browser-based content editor and static GitHub Pages deployment.",
+        "zh": "数据驱动的中英双语学术主页模板，支持浏览器在线编辑内容与 GitHub Pages 自动部署。"
+      },
+      "links": {
+        "paper": "",
+        "code": "https://github.com/sci-m-wang/live-vitae"
+      },
+      "pinned": false,
+      "stars": {
+        "count": 0,
+        "source": "GitHub",
+        "updatedAt": "2026-12-14",
+        "repository": "sci-m-wang/live-vitae"
       }
     },
     {
@@ -520,17 +647,17 @@
         "paper": "https://arxiv.org/abs/2309.16146",
         "code": "https://github.com/sci-m-wang/T-COL"
       },
-      "pinned": true,
+      "pinned": false,
       "stars": {
         "count": 2,
         "source": "GitHub",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-14",
         "repository": "sci-m-wang/T-COL"
       }
     },
     {
       "id": "mm-bigbench",
-      "title": "MM-BigBench",
+      "title": "MM-InstructEval / MM-BigBench",
       "role": {
         "en": "Key Contributor",
         "zh": "核心参与者"
@@ -541,14 +668,14 @@
         "zh": "面向多模态模型的综合评测基准，覆盖最佳性能、相对增益、稳定性与适应性等指标。"
       },
       "links": {
-        "paper": "https://arxiv.org/abs/2310.09036",
-        "code": "https://github.com/declare-lab/MM-BigBench"
+        "paper": "https://arxiv.org/abs/2405.07229",
+        "code": "https://github.com/declare-lab/MM-InstructEval"
       },
       "pinned": false,
       "stars": {
         "count": 31,
         "source": "GitHub",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-14",
         "repository": "declare-lab/MM-InstructEval"
       }
     },
@@ -561,8 +688,8 @@
       },
       "period": "",
       "description": {
-        "en": "A multi-turn dialogue model designed to provide emotionally engaged and empathetic responses; contributed to data construction and supervised fine-tuning.",
-        "zh": "面向情感参与与共情回应的多轮对话模型；参与数据构建与监督微调。"
+        "en": "A multi-turn dialogue model designed for emotionally engaged and empathetic responses, with contributions to data construction and supervised fine-tuning.",
+        "zh": "面向情感参与与共情回应的多轮对话模型，参与数据构建与监督微调。"
       },
       "links": {
         "paper": "",
@@ -572,7 +699,7 @@
       "stars": {
         "count": 98,
         "source": "GitHub",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-14",
         "repository": "NEU-DataMining/PICA"
       }
     }
@@ -597,6 +724,17 @@
         "zh": "Spotlight Poster Prize"
       },
       "event": "第六届中国情感计算大会",
+      "url": "",
+      "pinned": true
+    },
+    {
+      "id": "dut-phd-forum-2026",
+      "year": "2026",
+      "title": {
+        "en": "Second Prize, Oral Presentation",
+        "zh": "口头报告二等奖"
+      },
+      "event": "大连理工大学计算机学院第三届博士生论坛",
       "url": "",
       "pinned": true
     },
@@ -634,6 +772,17 @@
       "pinned": true
     },
     {
+      "id": "neu-scholarship-2025",
+      "year": "2025",
+      "title": {
+        "en": "First-class Social Named Scholarship",
+        "zh": "社会命名奖学金一等奖"
+      },
+      "event": "东北大学",
+      "url": "",
+      "pinned": false
+    },
+    {
       "id": "cail-2024",
       "year": "2024",
       "title": {
@@ -656,17 +805,6 @@
       "pinned": false
     },
     {
-      "id": "neu-scholarship-2025",
-      "year": "2025",
-      "title": {
-        "en": "First-class Social Named Scholarship",
-        "zh": "社会命名奖学金一等奖"
-      },
-      "event": "东北大学",
-      "url": "",
-      "pinned": false
-    },
-    {
       "id": "miit-2018",
       "year": "2018",
       "title": {
@@ -682,14 +820,14 @@
     {
       "id": "internlm-camp",
       "type": "teaching",
-      "period": "2024.06 — 2025.08",
+      "period": "2024.06 - 2025.08",
       "title": {
         "en": "Instructor, InternLM Practical Camp",
         "zh": "书生大模型实战营 · 讲师"
       },
       "description": {
-        "en": "Taught prompt engineering and SFT; organized prompt/SFT evaluation tracks for paper classification and formula recognition.",
-        "zh": "讲授提示工程、SFT 等课程，并组织论文分类、公式识别等 Prompt / SFT 赛道评测。"
+        "en": "Taught prompt engineering and SFT, and organized prompt and SFT evaluation tracks for paper classification and formula recognition.",
+        "zh": "讲授提示工程与 SFT 等课程，并组织论文分类、公式识别等 Prompt 和 SFT 赛道评测。"
       }
     },
     {
@@ -768,6 +906,10 @@
       "zh": "美国心理学会、中国中文信息学会、中国计算机学会、中国人工智能学会会员"
     },
     {
+      "en": "APA Campus Ambassador (2026 - Present)",
+      "zh": "美国心理学会（APA）校园大使（2026 至今）"
+    },
+    {
       "en": "TRAE Fellow",
       "zh": "TRAE Fellow"
     },
@@ -832,7 +974,7 @@
     {
       "id": "apa-campus-ambassador",
       "type": "academic",
-      "period": "2026 — Present",
+      "period": "2026 - Present",
       "title": "APA Campus Ambassador",
       "organization": "American Psychological Association (APA)",
       "description": {
@@ -880,24 +1022,24 @@
     {
       "id": "internlm-instructor",
       "type": "outreach",
-      "period": "2024.06 — 2025.08",
+      "period": "2024.06 - 2025.08",
       "title": "书生大模型实战营 · 讲师",
       "organization": "InternLM Practical Camp",
       "description": {
-        "en": "Taught prompt engineering and SFT; organized Prompt and SFT evaluation tracks for paper classification and formula recognition.",
-        "zh": "讲授提示工程、SFT 等课程，并组织论文分类、公式识别挑战赛的 Prompt 与 SFT 赛道评测。"
+        "en": "Taught prompt engineering and SFT, and organized Prompt and SFT evaluation tracks for paper classification and formula recognition.",
+        "zh": "讲授提示工程与 SFT 等课程，并组织论文分类与公式识别挑战赛的 Prompt 和 SFT 赛道评测。"
       },
       "url": ""
     },
     {
       "id": "peer-counselor",
       "type": "volunteer",
-      "period": "",
+      "period": "Ongoing",
       "title": "朋辈心理咨询师",
       "organization": "东北大学云起工作室",
       "description": {
-        "en": "Provided peer counseling and student mental-health support.",
-        "zh": "参与朋辈心理咨询与学生心理支持。"
+        "en": "Provided peer counseling and student mental-health support for more than 100 university students.",
+        "zh": "参与朋辈心理咨询与学生心理健康支持，累计服务 100+ 人次。"
       },
       "url": ""
     },
@@ -908,8 +1050,8 @@
       "title": "优秀博士生科技辅导员",
       "organization": "全国青少年高校科学营 · 东北大学分营",
       "description": {
-        "en": "Supported science communication and mentoring for participating secondary-school students.",
-        "zh": "面向参营中学生开展科学传播、科研交流与成长指导。"
+        "en": "Shared LLM research and prompt engineering practice with visiting secondary-school students.",
+        "zh": "面向参营中学生开展大语言模型研究分享、提示工程实践与科研交流。"
       },
       "url": ""
     },
@@ -920,13 +1062,64 @@
       "title": "助教",
       "organization": "哈尔滨工程大学“汇流 · 班助一”项目",
       "description": {
-        "en": "Providing voluntary tutoring for primary and secondary school pupils from low-income families.",
+        "en": "Provided voluntary tutoring for primary and secondary school pupils from low-income families.",
         "zh": "为贫困中小学生提供志愿辅导。"
       },
       "url": ""
     }
   ],
   "news": [
+    {
+      "id": "t-col-aaai-2027",
+      "date": "2026.11",
+      "kind": "Publication",
+      "displayTitle": "",
+      "source": "",
+      "title": {
+        "en": "T-COL (JAIR 2026) invited for presentation at AAAI 2027",
+        "zh": "JAIR 论文 T-COL 受邀在 AAAI 2027 展示"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      },
+      "image": "",
+      "url": "https://arxiv.org/abs/2309.16146"
+    },
+    {
+      "id": "dut-phd-forum-2026-news",
+      "date": "2026.10",
+      "kind": "Award",
+      "displayTitle": "",
+      "source": "",
+      "title": {
+        "en": "Received Second Prize for Oral Presentation at the 3rd CS Ph.D. Forum, Dalian University of Technology",
+        "zh": "获大连理工大学计算机学院第三届博士生论坛口头报告二等奖"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      },
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "preprints-2026-08",
+      "date": "2026.08",
+      "kind": "Publication",
+      "displayTitle": "",
+      "source": "",
+      "title": {
+        "en": "Released new preprints on personality evolution (BFI-Adapt), cross-concept creativity (C4), and capability-sustaining emotional dialogue (CSED)",
+        "zh": "发布人格演化（BFI-Adapt）、跨概念理解（C4）与能力保持型情感对话（CSED）三篇预印本"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      },
+      "image": "",
+      "url": "/publications/"
+    },
     {
       "id": "apa-campus-ambassador-2026",
       "date": "2026.07",
@@ -951,15 +1144,15 @@
       "displayTitle": "",
       "source": "",
       "title": {
-        "en": "GenPT accepted to ACL 2026",
-        "zh": "GenPT 被 ACL 2026 接收"
+        "en": "GenPT published at ACL 2026",
+        "zh": "GenPT 发表于 ACL 2026"
       },
       "summary": {
         "en": "",
         "zh": ""
       },
       "image": "",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&citation_for_view=dcqk_mMAAAAJ:ZeXyd9-uunAC"
+      "url": "https://aclanthology.org/2026.acl-long.1901/"
     },
     {
       "id": "persona-cogsci-2026",
@@ -968,8 +1161,8 @@
       "displayTitle": "",
       "source": "",
       "title": {
-        "en": "Persona Steering study accepted to CogSci 2026",
-        "zh": "Persona Steering 研究被 CogSci 2026 接收"
+        "en": "Persona Steering study published at CogSci 2026",
+        "zh": "Persona Steering 研究发表于 CogSci 2026"
       },
       "summary": {
         "en": "",
@@ -1134,12 +1327,12 @@
   ],
   "githubContributions": {
     "source": "GitHub public contribution graph and merged pull requests",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-14",
     "repositories": [
       {
         "repository": "ultraworkers/claw-code",
         "owner": "ultraworkers",
-        "stars": 194635,
+        "stars": 194517,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1151,7 +1344,7 @@
       {
         "repository": "different-ai/openwork",
         "owner": "different-ai",
-        "stars": 24709,
+        "stars": 24770,
         "commitContributions": 0,
         "pullRequestContributions": 2,
         "mergedPullRequestContributions": 0,
@@ -1163,7 +1356,7 @@
       {
         "repository": "NevaMind-AI/memU",
         "owner": "NevaMind-AI",
-        "stars": 14666,
+        "stars": 14668,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1175,7 +1368,7 @@
       {
         "repository": "EleutherAI/lm-evaluation-harness",
         "owner": "EleutherAI",
-        "stars": 14612,
+        "stars": 14667,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1187,7 +1380,7 @@
       {
         "repository": "langgptai/LangGPT",
         "owner": "langgptai",
-        "stars": 12778,
+        "stars": 12787,
         "commitContributions": 5,
         "pullRequestContributions": 4,
         "mergedPullRequestContributions": 3,
@@ -1199,7 +1392,7 @@
       {
         "repository": "dataabc/weiboSpider",
         "owner": "dataabc",
-        "stars": 9768,
+        "stars": 9777,
         "commitContributions": 2,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1211,7 +1404,7 @@
       {
         "repository": "ccfddl/ccf-deadlines",
         "owner": "ccfddl",
-        "stars": 9618,
+        "stars": 9638,
         "commitContributions": 1,
         "pullRequestContributions": 2,
         "mergedPullRequestContributions": 1,
@@ -1224,7 +1417,7 @@
       {
         "repository": "open-compass/opencompass",
         "owner": "open-compass",
-        "stars": 7679,
+        "stars": 7691,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1236,7 +1429,7 @@
       {
         "repository": "EvolvingLMMs-Lab/lmms-eval",
         "owner": "EvolvingLMMs-Lab",
-        "stars": 4524,
+        "stars": 4528,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1248,7 +1441,7 @@
       {
         "repository": "open-compass/VLMEvalKit",
         "owner": "open-compass",
-        "stars": 4514,
+        "stars": 4517,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1260,7 +1453,7 @@
       {
         "repository": "apachecn/pytorch-doc-zh",
         "owner": "apachecn",
-        "stars": 4223,
+        "stars": 4222,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1272,7 +1465,7 @@
       {
         "repository": "emeryberger/CSrankings",
         "owner": "emeryberger",
-        "stars": 3235,
+        "stars": 3232,
         "commitContributions": 10,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1284,7 +1477,7 @@
       {
         "repository": "InternLM/Tutorial",
         "owner": "InternLM",
-        "stars": 1986,
+        "stars": 1984,
         "commitContributions": 7,
         "pullRequestContributions": 8,
         "mergedPullRequestContributions": 7,
@@ -1296,7 +1489,7 @@
       {
         "repository": "exsinger-hub/Sivia",
         "owner": "exsinger-hub",
-        "stars": 413,
+        "stars": 417,
         "commitContributions": 0,
         "pullRequestContributions": 3,
         "mergedPullRequestContributions": 0,
@@ -1345,7 +1538,7 @@
       {
         "repository": "ecnu-sea/SEA",
         "owner": "ecnu-sea",
-        "stars": 91,
+        "stars": 92,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1485,6 +1678,18 @@
         "includedInStars": true
       },
       {
+        "repository": "amiyaAsia/amiya-app",
+        "owner": "amiyaAsia",
+        "stars": 0,
+        "commitContributions": 0,
+        "pullRequestContributions": 0,
+        "mergedPullRequestContributions": 29,
+        "years": [
+          2026
+        ],
+        "includedInStars": true
+      },
+      {
         "repository": "amiyaAsia/embodied-care-demo",
         "owner": "amiyaAsia",
         "stars": 0,
@@ -1497,12 +1702,36 @@
         "includedInStars": true
       },
       {
+        "repository": "amiyaAsia/somnos-ai",
+        "owner": "amiyaAsia",
+        "stars": 0,
+        "commitContributions": 0,
+        "pullRequestContributions": 0,
+        "mergedPullRequestContributions": 1,
+        "years": [
+          2026
+        ],
+        "includedInStars": true
+      },
+      {
         "repository": "ContiAI/ContiAI-Paper_template",
         "owner": "ContiAI",
         "stars": 0,
         "commitContributions": 2,
         "pullRequestContributions": 0,
         "mergedPullRequestContributions": 0,
+        "years": [
+          2025
+        ],
+        "includedInStars": true
+      },
+      {
+        "repository": "ContiAI/DBS_Exploration",
+        "owner": "ContiAI",
+        "stars": 0,
+        "commitContributions": 0,
+        "pullRequestContributions": 0,
+        "mergedPullRequestContributions": 5,
         "years": [
           2025
         ],
@@ -1647,6 +1876,30 @@
         "commitContributions": 10,
         "pullRequestContributions": 0,
         "mergedPullRequestContributions": 0,
+        "years": [
+          2023
+        ],
+        "includedInStars": true
+      },
+      {
+        "repository": "Qiusuo-AI/QiusuoAI_Communication",
+        "owner": "Qiusuo-AI",
+        "stars": 0,
+        "commitContributions": 0,
+        "pullRequestContributions": 0,
+        "mergedPullRequestContributions": 1,
+        "years": [
+          2023
+        ],
+        "includedInStars": true
+      },
+      {
+        "repository": "Qiusuo-AI/QiusuoAI_Projects",
+        "owner": "Qiusuo-AI",
+        "stars": 0,
+        "commitContributions": 0,
+        "pullRequestContributions": 0,
+        "mergedPullRequestContributions": 1,
         "years": [
           2023
         ],

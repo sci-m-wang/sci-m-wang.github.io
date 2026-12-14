@@ -2,8 +2,8 @@
   {
     "id": "genpt-2026",
     "title": "GenPT: Beyond Self-Report for Reliable LLM Psychometrics via Generative Projective Testing",
-    "authors": "Ming Wang, S. Wu, B. Wang, L. Lin, Y. Chen, X. Yang, D. Wang, S. Feng, et al.",
-    "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics",
+    "authors": "Ming Wang, Shuang Wu, Bixuan Wang, Lu Lin, Yuxin Chen, Xiaocui Yang, Daling Wang, Shi Feng, Yifei Zhang, Yufan Sun",
+    "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 40958-40974",
     "venueShort": "ACL 2026",
     "year": 2026,
     "category": "first",
@@ -14,22 +14,28 @@
       "Machine psychology"
     ],
     "arxivId": "",
+    "publishedAt": "2026-07",
+    "doi": "10.18653/v1/2026.acl-long.1901",
     "links": {
-      "paper": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&citation_for_view=dcqk_mMAAAAJ:ZeXyd9-uunAC",
-      "pdf": "",
-      "code": ""
+      "paper": "https://aclanthology.org/2026.acl-long.1901/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1901.pdf",
+      "code": "https://github.com/sci-m-wang/GenPT"
+    },
+    "abstract": {
+      "en": "Self-report questionnaires remain the default tool for probing the psychological characteristics of Large Language Model (LLM) agents, yet classical instruments (BFI, BDI, MBTI, BSS) inherit three well-known threats under LLMs: contamination from training corpora, directional bias under social-desirability framing, and limited responsiveness to context beyond the item text. We ask whether a projective paradigm can be adapted into a usable psychometric tool for LLM agents. We introduce GenPT (Generative Projective Testing), which reformulates TAT, Rorschach, and SCT with newly generated stimuli and organises assessment as a three-stage pipeline (Behavior Collection -> Interpretation -> Diagnosis) grounded in SCORS-G and a Simplified Rorschach Analysis System. On personality traits (Big Five, MBTI) and mental-health risks (depression, suicide ideation), questionnaires exhibit systematic directional shifts under social-desirability framing, most strongly on suicide ideation, whereas GenPT's collected behavioral patterns stay near the symmetric baseline. Under a longitudinal counselling context, GenPT-based depression assessment shifts by roughly an order of magnitude more than its questionnaire counterpart. Questionnaires remain competitive on clean-persona trait tasks where items align lexically with the persona description. Overall, GenPT complements rather than replaces self-report when contamination resistance, bias asymmetry, and context sensitivity matter.",
+      "zh": ""
     },
     "citations": {
-      "count": 0,
+      "count": 2,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     }
   },
   {
     "id": "persona-steering-2026",
     "title": "A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities",
     "authors": "J. Chen*, Ming Wang*, T. Xie, S. Feng, Y. Liu",
-    "venue": "Annual Meeting of the Cognitive Science Society",
+    "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society, Vol. 48, pp. 1611-1618",
     "venueShort": "CogSci 2026",
     "year": 2026,
     "category": "cofirst",
@@ -46,9 +52,9 @@
       "code": ""
     },
     "citations": {
-      "count": 0,
+      "count": 4,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
       "en": "Imbuing Large Language Models (LLMs) with specific personas is prevalent for tailoring interaction styles, yet the impact on underlying cognitive capabilities remains unexplored. We employ the Neuron-based Personality Trait Induction (NPTI) framework to induce Big Five personality traits in LLMs and evaluate performance across six cognitive benchmarks. Our findings reveal that persona induction produces stable, reproducible shifts in cognitive task performance beyond surface-level stylistic changes. These effects exhibit strong task dependence: certain personalities yield consistent gains on instruction-following, while others impair complex reasoning. Effect magnitude varies systematically by trait dimension, with Openness and Extraversion exerting the most robust influence. Furthermore, LLM effects show 73.68% directional consistency with human personality-cognition relationships. Capitalizing on these regularities, we propose Dynamic Persona Routing (DPR), a lightweight query-adaptive strategy that outperforms the best static persona without additional training.",
@@ -63,8 +69,8 @@
     "id": "t-col-2026",
     "title": "T-COL: Generating Counterfactual Explanations for General User Preferences on Variable Machine Learning Systems",
     "authors": "Ming Wang, Daling Wang, Wenfang Wu, Shi Feng, Yifei Zhang",
-    "venue": "Journal of Artificial Intelligence Research, Vol. 85",
-    "venueShort": "JAIR 2026",
+    "venue": "Journal of Artificial Intelligence Research, Vol. 85 (presented at AAAI 2027)",
+    "venueShort": "JAIR 2026 · AAAI 2027",
     "year": 2026,
     "category": "first",
     "status": "published",
@@ -77,12 +83,12 @@
     "links": {
       "paper": "https://arxiv.org/abs/2309.16146",
       "pdf": "https://arxiv.org/pdf/2309.16146",
-      "code": "https://github.com/NEU-DataMining/T-COL"
+      "code": "https://github.com/sci-m-wang/T-COL"
     },
     "citations": {
       "count": 2,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
       "en": "To address the interpretability challenge in machine learning (ML) systems, counterfactual explanations (CEs) have emerged as a promising solution. CEs are unique as they provide workable suggestions to users, instead of explaining why a certain outcome was predicted. The application of CEs encounters two main challenges: general user preferences and variable ML systems. On one hand, user preferences for specific values can vary depending on the task and scenario. On the other hand, the ML systems for verification may change while the CEs are performed. Thus, user preferences tend to be general rather than specific, and CEs need to be adaptable to variable ML models while maintaining robustness even as these models change. Facing these challenges, we propose general user preferences based on insights from psychology and behavioral science, and add the challenge of non-static ML systems as one preference. Moreover, we introduce a novel method, Tree-based Conditions Optional Links (T-COL) for generating CEs adaptable to general user preferences. Moreover, we employ T-COL to enhance the robustness of CEs with specific conditions, making CEs robust even when the ML models are replaced. To assess subjectivity preferences, we define LLM-based autonomous agents to simulate users and align them with real users. Experiments show that T-COL outperforms all baselines in adapting to general user preferences.",
@@ -97,7 +103,7 @@
     "id": "annaagent-2025",
     "title": "AnnaAgent: Dynamic Evolution Agent System with Multi-Session Memory for Realistic Seeker Simulation",
     "authors": "Ming Wang, Peidong Wang, Lin Wu, Xiaocui Yang, Daling Wang, Shi Feng, Yuxin Chen, Bixuan Wang, Yifei Zhang",
-    "venue": "Findings of the Association for Computational Linguistics: ACL, pp. 23221–23235",
+    "venue": "Findings of the Association for Computational Linguistics: ACL 2025, pp. 23221-23235",
     "venueShort": "Findings of ACL 2025",
     "year": 2025,
     "category": "first",
@@ -114,12 +120,12 @@
       "code": "https://github.com/sci-m-wang/AnnaAgent"
     },
     "citations": {
-      "count": 21,
+      "count": 40,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "Constrained by the cost and ethical concerns of involving real seekers in AI-driven mental health, researchers develop LLM-based conversational agents (CAs) with tailored configurations, such as profiles, symptoms, and scenarios, to simulate seekers. While these efforts advance AI in mental health, achieving more realistic seeker simulation remains hindered by two key challenges: dynamic evolution and multi-session memory. Seekers' mental states often fluctuate during counseling, which typically spans multiple sessions. To address this, we propose AnnaAgent, an emotional and cognitive dynamic agent system equipped with tertiary memory. AnnaAgent incorporates an emotion modulator and a complaint elicitor trained on real counseling dialogues, enabling dynamic control of the simulator's configurations. Additionally, its tertiary memory mechanism effectively integrates short-term and long-term memory across sessions. Evaluation results, both automated and manual, demonstrate that AnnaAgent achieves more realistic seeker simulation in psychological counseling compared to existing baselines. The ethically reviewed and screened code can be found on https://github.com/sci-m-wang/AnnaAgent.",
+      "en": "Constrained by the cost and ethical concerns of involving real seekers in AI-driven mental health, researchers develop LLM-based conversational agents (CAs) with tailored configurations, such as profiles, symptoms, and scenarios, to simulate seekers. While these efforts advance AI in mental health, achieving more realistic seeker simulation remains hindered by two key challenges: dynamic evolution and multi-session memory. Seekers' mental states often fluctuate during counseling, which typically spans multiple sessions. To address this, we propose AnnaAgent, an emotional and cognitive dynamic agent system equipped with tertiary memory. AnnaAgent incorporates an emotion modulator and a complaint elicitor trained on real counseling dialogues, enabling dynamic control of the simulator's configurations. Additionally, its tertiary memory mechanism effectively integrates short-term and long-term memory across sessions. Evaluation results, both automated and manual, demonstrate that AnnaAgent achieves more realistic seeker simulation in psychological counseling compared to existing baselines.",
       "zh": ""
     },
     "publishedAt": "2025-05-31",
@@ -131,7 +137,7 @@
     "id": "generative-link-tree-2022",
     "title": "Generative Link Tree: A Counterfactual Explanation Generation Approach with High Data Fidelity",
     "authors": "Ming Wang, Wenfang Wu, Daling Wang, Shi Feng, Yifei Zhang",
-    "venue": "Computer Science, 49(9), 33–40",
+    "venue": "Computer Science, 49(9), 33-40",
     "venueShort": "Computer Science 2022",
     "year": 2022,
     "category": "first",
@@ -145,12 +151,12 @@
     "links": {
       "paper": "https://www.jsjkx.com/CN/1002-137X/home.shtml",
       "pdf": "",
-      "code": ""
+      "code": "https://github.com/sci-m-wang/GLT"
     },
     "citations": {
       "count": 2,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     }
   },
   {
@@ -174,12 +180,12 @@
       "code": "https://github.com/wzhwzhwzh0921/S-D-Mamba"
     },
     "citations": {
-      "count": 453,
+      "count": 654,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "In the realm of time series forecasting (TSF), it is imperative for models to adeptly discern and distill hidden patterns within historical time series data to forecast future states. Transformer-based models exhibit formidable efficacy in TSF, primarily attributed to their advantage in apprehending these patterns. However, the quadratic complexity of the Transformer leads to low computational efficiency and high costs, which somewhat hinders the deployment of the TSF model in real-world scenarios. Recently, Mamba, a selective state space model, has gained traction due to its ability to process dependencies in sequences while maintaining near-linear complexity. For TSF tasks, these characteristics enable Mamba to comprehend hidden patterns as the Transformer and reduce computational overhead compared to the Transformer. Therefore, we propose a Mamba-based model named Simple-Mamba (S-Mamba) for TSF. Specifically, we tokenize the time points of each variate autonomously via a linear layer. A bidirectional Mamba layer is utilized to extract inter-variate correlations and a Feed-Forward Network is set to learn temporal dependencies. Finally, the generation of forecast outcomes through a linear mapping layer. Experiments on thirteen public datasets prove that S-Mamba maintains low computational overhead and achieves leading performance. Furthermore, we conduct extensive experiments to explore Mamba's potential in TSF tasks. Our code is available at https://github.com/wzhwzhwzh0921/S-D-Mamba.",
+      "en": "In the realm of time series forecasting (TSF), it is imperative for models to adeptly discern and distill hidden patterns within historical time series data to forecast future states. Transformer-based models exhibit formidable efficacy in TSF, primarily attributed to their advantage in apprehending these patterns. However, the quadratic complexity of the Transformer leads to low computational efficiency and high costs, which somewhat hinders the deployment of the TSF model in real-world scenarios. Recently, Mamba, a selective state space model, has gained traction due to its ability to process dependencies in sequences while maintaining near-linear complexity. For TSF tasks, these characteristics enable Mamba to comprehend hidden patterns as the Transformer and reduce computational overhead compared to the Transformer. Therefore, we propose a Mamba-based model named Simple-Mamba (S-Mamba) for TSF. Specifically, we tokenize the time points of each variate autonomously via a linear layer. A bidirectional Mamba layer is utilized to extract inter-variate correlations and a Feed-Forward Network is set to learn temporal dependencies. Finally, the generation of forecast outcomes through a linear mapping layer. Experiments on thirteen public datasets prove that S-Mamba maintains low computational overhead and achieves leading performance. Furthermore, we conduct extensive experiments to explore Mamba's potential in TSF tasks.",
       "zh": ""
     },
     "publishedAt": "2024-03-17",
@@ -207,12 +213,12 @@
       "code": "https://github.com/declare-lab/MM-InstructEval"
     },
     "citations": {
-      "count": 64,
+      "count": 73,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "The emergence of multimodal large language models (MLLMs) has triggered extensive research in model evaluation. While existing evaluation studies primarily focus on unimodal (vision-only) comprehension and reasoning capabilities, they overlook critical assessments of complex multimodal reasoning tasks that require integrated understanding of both visual and textual contexts. Such multimodal tasks present unique challenges, demanding sophisticated reasoning across multiple modalities and deep comprehension of multimodal contexts. In this paper, we present MM-InstructEval, a comprehensive evaluation framework that incorporates diverse metrics to assess model performance across various multimodal reasoning tasks with vision-text contexts. We conduct extensive zero-shot evaluations on 45 models (including 36 MLLMs) across 16 multimodal datasets, encompassing 6 distinct tasks using 10 different instructions. Our framework introduces multiple innovative metrics, including the 'Best Performance' metric to benchmark peak model capabilities, the 'Mean Relative Gain' metric to assess overall efficacy across models and instructions, the 'Stability' metric to measure robustness, and the 'Adaptability' metric to quantify the compatibility between models and instructions. Through comprehensive evaluation and analysis, we uncover several significant insights about model architectures, instruction formats, and their interactions in multimodal reasoning tasks. Our findings establish new benchmarks for assessing the reasoning capabilities of MLLMs and provide strategic guidance for future developments. To facilitate continued research and evaluation in this field, we release our framework and resources at https://github.com/declare-lab/MM-InstructEval, with an interactive leaderboard available at MM-InstructEval Leaderboard (https://declare-lab.github.io/MM-InstructEval/).",
+      "en": "The emergence of multimodal large language models (MLLMs) has triggered extensive research in model evaluation. While existing evaluation studies primarily focus on unimodal (vision-only) comprehension and reasoning capabilities, they overlook critical assessments of complex multimodal reasoning tasks that require integrated understanding of both visual and textual contexts. Such multimodal tasks present unique challenges, demanding sophisticated reasoning across multiple modalities and deep comprehension of multimodal contexts. In this paper, we present MM-InstructEval, a comprehensive evaluation framework that incorporates diverse metrics to assess model performance across various multimodal reasoning tasks with vision-text contexts. We conduct extensive zero-shot evaluations on 45 models (including 36 MLLMs) across 16 multimodal datasets, encompassing 6 distinct tasks using 10 different instructions. Our framework introduces multiple innovative metrics, including the 'Best Performance' metric to benchmark peak model capabilities, the 'Mean Relative Gain' metric to assess overall efficacy across models and instructions, the 'Stability' metric to measure robustness, and the 'Adaptability' metric to quantify the compatibility between models and instructions. Through comprehensive evaluation and analysis, we uncover several significant insights about model architectures, instruction formats, and their interactions in multimodal reasoning tasks.",
       "zh": ""
     },
     "publishedAt": "2024-05-12",
@@ -221,10 +227,43 @@
     "primaryCategory": "cs.MM"
   },
   {
+    "id": "self-evolving-data-engineers-2025",
+    "title": "Language Models as Continuous Self-Evolving Data Engineers",
+    "authors": "Peidong Wang, Ming Wang, Zhiming Ma, Xiaocui Yang, Shi Feng, Daling Wang, Yifei Zhang, Kaisong Song",
+    "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+    "venueShort": "EMNLP 2025",
+    "year": 2025,
+    "category": "coauthor",
+    "status": "published",
+    "pinned": false,
+    "badges": [
+      "Self-evolving systems"
+    ],
+    "arxivId": "2412.15151",
+    "links": {
+      "paper": "https://arxiv.org/abs/2412.15151",
+      "pdf": "https://arxiv.org/pdf/2412.15151",
+      "code": ""
+    },
+    "citations": {
+      "count": 9,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    },
+    "abstract": {
+      "en": "Large Language Models (LLMs) have demonstrated remarkable capabilities on various tasks, while the further evolvement is limited to the lack of high-quality training data. In addition, traditional training approaches rely too much on expert-labeled data, setting a ceiling on the performance of LLMs. To address this issue, we propose a novel paradigm named LANCE (LANguage models as Continuous self-Evolving data engineers) that enables LLMs to train themselves by autonomously generating, cleaning, reviewing, and annotating data with preference information. Our approach demonstrates that LLMs can serve as continuous self-evolving data engineers, significantly reducing the time and cost of the post-training data construction. Through iterative fine-tuning on Qwen2 series models, we validate the effectiveness of LANCE across various tasks, showing that it can maintain high-quality data generation and continuously improve model performance. Across multiple benchmark dimensions, LANCE results in an average score enhancement of 3.64 for Qwen2-7B and 1.75 for Qwen2-7B-Instruct.",
+      "zh": ""
+    },
+    "publishedAt": "2024-12-19",
+    "preprintUpdatedAt": "2025-02-13",
+    "doi": "",
+    "primaryCategory": "cs.CL"
+  },
+  {
     "id": "feel-2024",
     "title": "FEEL: A Framework for Evaluating Emotional Support Capability with Large Language Models",
     "authors": "Huaiwen Zhang*, Yu Chen*, Ming Wang, Shi Feng",
-    "venue": "International Conference on Intelligent Computing, pp. 96–107",
+    "venue": "International Conference on Intelligent Computing, pp. 96-107",
     "venueShort": "ICIC 2024",
     "year": 2024,
     "category": "coauthor",
@@ -241,12 +280,12 @@
       "code": "https://github.com/Ansisy/FEEL"
     },
     "citations": {
-      "count": 11,
+      "count": 14,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "Emotional Support Conversation (ESC) is a typical dialogue that can effectively assist the user in mitigating emotional pressures. However, owing to the inherent subjectivity involved in analyzing emotions, current non-artificial methodologies face challenges in effectively appraising the emotional support capability. These metrics exhibit a low correlation with human judgments. Concurrently, manual evaluation methods extremely will cause high costs. To solve these problems, we propose a novel model FEEL (Framework for Evaluating Emotional Support Capability with Large Lan-guage Models), employing Large Language Models (LLMs) as evaluators to assess emotional support capabilities. The model meticulously considers various evaluative aspects of ESC to apply a more comprehensive and accurate evaluation method for ESC. Additionally, it employs a probability distribution approach for a more stable result and integrates an ensemble learning strategy, leveraging multiple LLMs with assigned weights to enhance evaluation accuracy. To appraise the performance of FEEL, we conduct extensive experiments on existing ESC model dialogues. Experimental results demonstrate our model exhibits a substantial enhancement in alignment with human evaluations compared to the baselines. Our source code is available at https://github.com/Ansisy/FEEL.",
+      "en": "Emotional Support Conversation (ESC) is a typical dialogue that can effectively assist the user in mitigating emotional pressures. However, owing to the inherent subjectivity involved in analyzing emotions, current non-artificial methodologies face challenges in effectively appraising the emotional support capability. These metrics exhibit a low correlation with human judgments. Concurrently, manual evaluation methods cause high costs. To solve these problems, we propose FEEL (Framework for Evaluating Emotional Support Capability with Large Language Models), employing Large Language Models as evaluators to assess emotional support capabilities. The model considers various evaluative aspects of ESC, employs a probability distribution approach for stable results, and integrates an ensemble strategy across multiple LLMs with assigned weights to enhance evaluation accuracy. Experiments on existing ESC model dialogues demonstrate substantial gains in alignment with human evaluations compared to baselines.",
       "zh": ""
     },
     "publishedAt": "2024-03-23",
@@ -258,7 +297,7 @@
     "id": "sentiment-triplet-2024",
     "title": "Sentiment Triplet Extraction with Multi-view Contrastive Learning",
     "authors": "Wenfang Wu, Daling Wang, Ming Wang, Shi Feng, Yifei Zhang",
-    "venue": "IEEE Transactions on Affective Computing, 16(3), 1526–1542",
+    "venue": "IEEE Transactions on Affective Computing, 16(3), 1526-1542",
     "venueShort": "IEEE TAC 2024",
     "year": 2024,
     "category": "coauthor",
@@ -274,9 +313,9 @@
       "code": ""
     },
     "citations": {
-      "count": 12,
+      "count": 15,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     }
   },
   {
@@ -300,178 +339,207 @@
       "code": ""
     },
     "citations": {
-      "count": 7,
+      "count": 11,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     }
   },
   {
-    "id": "self-evolving-data-engineers-2025",
-    "title": "Language Models as Continuous Self-Evolving Data Engineers",
-    "authors": "Peidong Wang, Ming Wang, Zhiming Ma, Xiaocui Yang, Shi Feng, Daling Wang, Yifei Zhang, Kaisong Song",
-    "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
-    "venueShort": "EMNLP 2025",
-    "year": 2025,
-    "category": "coauthor",
-    "status": "published",
-    "pinned": false,
-    "badges": [
-      "Self-evolving systems"
-    ],
-    "arxivId": "2412.15151",
-    "links": {
-      "paper": "https://arxiv.org/abs/2412.15151",
-      "pdf": "https://arxiv.org/pdf/2412.15151",
-      "code": ""
-    },
-    "citations": {
-      "count": 6,
-      "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
-    },
-    "abstract": {
-      "en": "Large Language Models (LLMs) have demonstrated remarkable capabilities on various tasks, while the further evolvement is limited to the lack of high-quality training data. In addition, traditional training approaches rely too much on expert-labeled data, setting a ceiling on the performance of LLMs. To address this issue, we propose a novel paradigm named LANCE (LANguage models as Continuous self-Evolving data engineers) that enables LLMs to train themselves by autonomously generating, cleaning, reviewing, and annotating data with preference information. Our approach demonstrates that LLMs can serve as continuous self-evolving data engineers, significantly reducing the time and cost of the post-training data construction. Through iterative fine-tuning on Qwen2 series models, we validate the effectiveness of LANCE across various tasks, showing that it can maintain high-quality data generation and continuously improve model performance. Across multiple benchmark dimensions, LANCE results in an average score enhancement of 3.64 for Qwen2-7B and 1.75 for Qwen2-7B-Instruct. This training paradigm with autonomous data construction not only reduces the reliance on human experts or external models but also ensures that the data aligns with human preferences, paving the way for the development of future superintelligent systems that can exceed human capabilities. Codes are available at: https://github.com/Control-derek/LANCE.",
-      "zh": ""
-    },
-    "publishedAt": "2024-12-19",
-    "preprintUpdatedAt": "2025-02-13",
-    "doi": "",
-    "primaryCategory": "cs.CL"
-  },
-  {
-    "id": "langgpt-2024",
-    "title": "LangGPT: Rethinking Structured Reusable Prompt Design Framework for LLMs from the Programming Language",
-    "authors": "Ming Wang, Yuanzhong Liu, Xiaoyu Liang, Songlian Li, Yijie Huang, Xiaoming Zhang, Sijia Shen, Chaofeng Guan, et al.",
-    "venue": "arXiv preprint arXiv:2402.16929",
+    "id": "temporal-adaptation-hiatus-2026",
+    "title": "Can Agents Keep Up with Time? An Empirical Analysis of Temporal Adaptation After a Conversational Hiatus",
+    "authors": "Hongguan Su*, Ming Wang*, Shun Zhang, Yifan Wang, Rong Yin, Zhiming Ma, Mengzheng Yang, Peng Chen",
+    "venue": "arXiv preprint arXiv:2611.17806",
     "venueShort": "Working paper",
-    "year": 2024,
-    "category": "working",
-    "status": "preprint",
-    "pinned": true,
-    "badges": [
-      "Prompt design",
-      "Open source"
-    ],
-    "arxivId": "2402.16929",
-    "links": {
-      "paper": "https://arxiv.org/abs/2402.16929",
-      "pdf": "https://arxiv.org/pdf/2402.16929",
-      "code": "https://github.com/EmbraceAGI/LangGPT"
-    },
-    "citations": {
-      "count": 45,
-      "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
-    },
-    "abstract": {
-      "en": "LLMs have demonstrated commendable performance across diverse domains. Nevertheless, formulating high-quality prompts to instruct LLMs proficiently poses a challenge for non-AI experts. Existing research in prompt engineering suggests somewhat scattered optimization principles and designs empirically dependent prompt optimizers. Unfortunately, these endeavors lack a structured design template, incurring high learning costs and resulting in low reusability. In addition, it is not conducive to the iterative updating of prompts. Inspired by structured reusable programming languages, we propose LangGPT, a dual-layer prompt design framework as the programming language for LLMs. LangGPT has an easy-to-learn normative structure and provides an extended structure for migration and reuse. Experiments illustrate that LangGPT significantly enhances the performance of LLMs. Moreover, the case study shows that LangGPT leads LLMs to generate higher-quality responses. Furthermore, we analyzed the ease of use and reusability of LangGPT through a user survey in our online community.",
-      "zh": ""
-    },
-    "publishedAt": "2024-02-26",
-    "preprintUpdatedAt": "2024-06-29",
-    "doi": "",
-    "primaryCategory": "cs.SE"
-  },
-  {
-    "id": "hirag-2024",
-    "title": "Hierarchical Retrieval-Augmented Generation Model with Rethink for Multi-hop Question Answering",
-    "authors": "Xiaoming Zhang*, Ming Wang*, Xiaocui Yang*, Daling Wang, Shi Feng, Yifei Zhang",
-    "venue": "arXiv preprint arXiv:2408.11875",
-    "venueShort": "Working paper",
-    "year": 2024,
+    "year": 2026,
     "category": "working",
     "status": "preprint",
     "pinned": false,
     "badges": [
       "Co-first author",
-      "RAG"
+      "Temporal adaptation"
     ],
-    "arxivId": "2408.11875",
+    "arxivId": "2611.17806",
+    "publishedAt": "2026-11-13",
+    "doi": "10.48550/arXiv.2611.17806",
+    "primaryCategory": "cs.AI",
     "links": {
-      "paper": "https://arxiv.org/abs/2408.11875",
-      "pdf": "https://arxiv.org/pdf/2408.11875",
+      "paper": "https://arxiv.org/abs/2611.17806",
+      "pdf": "https://arxiv.org/pdf/2611.17806",
       "code": ""
     },
-    "citations": {
-      "count": 23,
-      "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
-    },
     "abstract": {
-      "en": "Multi-hop Question Answering (QA) necessitates complex reasoning by integrating multiple pieces of information to resolve intricate questions. However, existing QA systems encounter challenges such as outdated information, context window length limitations, and an accuracy-quantity trade-off. To address these issues, we propose a novel framework, the Hierarchical Retrieval-Augmented Generation Model with Rethink (HiRAG), comprising Decomposer, Definer, Retriever, Filter, and Summarizer five key modules. We introduce a new hierarchical retrieval strategy that incorporates both sparse retrieval at the document level and dense retrieval at the chunk level, effectively integrating their strengths. Additionally, we propose a single-candidate retrieval method to mitigate the limitations of multi-candidate retrieval. We also construct two new corpora, Indexed Wikicorpus and Profile Wikicorpus, to address the issues of outdated and insufficient knowledge. Our experimental results on four datasets demonstrate that HiRAG outperforms state-of-the-art models across most metrics, and our Indexed Wikicorpus is effective. The code for HiRAG is available at https://github.com/2282588541a/HiRAG",
+      "en": "Long-horizon agents increasingly serve as persistent personal assistants across modern web platforms, managing schedules, applications, and multi-step plans over weeks or months. Users often return to an ongoing conversation after a long conversational hiatus, while earlier bookings and preparation notes stay on record. During this hiatus, scheduled dates may pass even though the retained records remain unchanged and event outcomes go unrecorded. We frame the ability to perceive the current time and apply it when interpreting dated records as temporal state perception and use. To study it, we design session-rekindling tasks that keep the earlier conversation fixed and vary only the follow-up date and how temporal information reaches the agent. Experiments across five model routes and five temporal-information conditions show that agents reliably query the clock and note that a scheduled date has passed, yet many still tell users to prepare for the expired event. Supplying explicit temporal context reduces this error, and providing the computed date relation removes it entirely.",
       "zh": ""
     },
-    "publishedAt": "2024-08-20",
-    "preprintUpdatedAt": "2024-08-20",
-    "doi": "",
-    "primaryCategory": "cs.CL"
+    "citations": {
+      "count": 0,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    }
   },
   {
-    "id": "minstrel-2024",
-    "title": "Minstrel: Structural Prompt Generation with Multi-Agents Coordination for Non-AI Experts",
-    "authors": "Ming Wang, Yuanzhong Liu, Xiaoyu Liang, Yijie Huang, Daling Wang, Xiaocui Yang, Sijia Shen, Shi Feng, et al.",
-    "venue": "arXiv preprint arXiv:2409.13449",
+    "id": "affective-episodic-retrospection-2026",
+    "title": "Can Agents Relive Past Experiences? Diagnosing Event-Affect Decoupling in Affective-Episodic Retrospection",
+    "authors": "Tingna Xie, Ming Wang, Shi Feng, Yongkang Liu",
+    "venue": "arXiv preprint arXiv:2611.15655",
     "venueShort": "Working paper",
-    "year": 2024,
+    "year": 2026,
     "category": "working",
     "status": "preprint",
     "pinned": false,
     "badges": [
-      "Multi-agent",
-      "Prompt generation"
+      "Episodic memory",
+      "Affective computing"
     ],
-    "arxivId": "2409.13449",
+    "arxivId": "2611.15655",
+    "publishedAt": "2026-11-11",
+    "doi": "10.48550/arXiv.2611.15655",
+    "primaryCategory": "cs.CL",
     "links": {
-      "paper": "https://arxiv.org/abs/2409.13449",
-      "pdf": "https://arxiv.org/pdf/2409.13449",
-      "code": "https://github.com/sci-m-wang/Minstrel"
-    },
-    "citations": {
-      "count": 9,
-      "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "paper": "https://arxiv.org/abs/2611.15655",
+      "pdf": "https://arxiv.org/pdf/2611.15655",
+      "code": ""
     },
     "abstract": {
-      "en": "LLMs have demonstrated commendable performance across diverse domains. Nevertheless, formulating high-quality prompts to assist them in their work poses a challenge for non-AI experts. Existing research in prompt engineering suggests somewhat scattered optimization principles and designs empirically dependent prompt optimizers. Unfortunately, these endeavors lack a structural design, incurring high learning costs and it is not conducive to the iterative updating of prompts, especially for non-AI experts. Inspired by structured reusable programming languages, we propose LangGPT, a structural prompt design framework. Furthermore, we introduce Minstrel, a multi-generative agent system with reflection to automate the generation of structural prompts. Experiments and the case study illustrate that structural prompts generated by Minstrel or written manually significantly enhance the performance of LLMs. Furthermore, we analyze the ease of use of structural prompts through a user survey in our online community.",
+      "en": "As memory-augmented agents increasingly support long-term and personalized interactions, reliable recall of emotional experiences while preserving their associated affect becomes necessary. Existing evaluations usually assess emotion accuracy and factual memory grounding separately, overlooking event-affect correspondence. We formulate Affective-Episodic Retrospection (AER) to evaluate the recovery of past events, associated affects, and their correspondence, and define Event-Affect Decoupling as a failure mode where the correct emotion is recalled but attached to the wrong episode. We propose EM-TRACE, a stage-wise framework decomposing AER into retrieval, affect recovery, and realization. On a controlled GoEmotions-based benchmark, emotion-only retrieval achieves 28.65% affect recovery but retrieves the target episode for only 4.44% of queries, showing that episode retrieval, affect recovery, event-affect binding, and generation quality must be evaluated jointly.",
       "zh": ""
     },
-    "publishedAt": "2024-09-20",
-    "preprintUpdatedAt": "2024-09-20",
-    "doi": "",
-    "primaryCategory": "cs.CL"
+    "citations": {
+      "count": 0,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    }
   },
   {
-    "id": "repair-2025",
-    "title": "REPAIR: Robust Editing via Progressive Adaptive Intervention and Reintegration",
-    "authors": "Y. Wang, Ming Wang, H. Song, W. Huang, C. Wang, Y. Xie, X. Ran",
-    "venue": "arXiv preprint arXiv:2510.01879",
+    "id": "pacerec-2026",
+    "title": "PACERec: Progressive Adaptation of LLM Item Embeddings with Collaborative Evidence for Recommendation",
+    "authors": "Junzhao Huang, Xi Wu, Zihan Wang, Zijing Wang, Ming Wang, Kang Liu, Xiaocui Yang, Shi Feng, Daling Wang, Yifei Zhang, Ting Yang, Xurui Li",
+    "venue": "arXiv preprint arXiv:2611.03068",
     "venueShort": "Working paper",
-    "year": 2025,
+    "year": 2026,
     "category": "working",
     "status": "preprint",
     "pinned": false,
     "badges": [
-      "Model editing"
+      "LLM recommendation"
     ],
-    "arxivId": "2510.01879",
+    "arxivId": "2611.03068",
+    "publishedAt": "2026-11-02",
+    "doi": "10.48550/arXiv.2611.03068",
+    "primaryCategory": "cs.IR",
     "links": {
-      "paper": "https://arxiv.org/abs/2510.01879",
-      "pdf": "https://arxiv.org/pdf/2510.01879",
+      "paper": "https://arxiv.org/abs/2611.03068",
+      "pdf": "https://arxiv.org/pdf/2611.03068",
       "code": ""
     },
-    "citations": {
-      "count": 2,
-      "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
-    },
     "abstract": {
-      "en": "Post-training for large language models (LLMs) is constrained by the high cost of acquiring new knowledge or correcting errors and by the unintended side effects that frequently arise from retraining. To address these issues, we introduce REPAIR (Robust Editing via Progressive Adaptive Intervention and Reintegration), a lifelong editing framework designed to support precise and low-cost model updates while preserving non-target knowledge. REPAIR mitigates the instability and conflicts of large-scale sequential edits through a closed-loop feedback mechanism coupled with dynamic memory management. Furthermore, by incorporating frequent knowledge fusion and enforcing strong locality guards, REPAIR effectively addresses the shortcomings of traditional distribution-agnostic approaches that often overlook unintended ripple effects. Our experiments demonstrate that REPAIR boosts editing accuracy by 10%-30% across multiple model families and significantly reduces knowledge forgetting. This work introduces a robust framework for developing reliable, scalable, and continually evolving LLMs.",
+      "en": "Large language model (LLM) embeddings are widely adopted in sequential recommendation to encode static item attributes and alleviate the limitations of item ID embeddings under sparse interactions. However, these embeddings typically capture static content similarity while neglecting sequential transitions and struggle to transfer preceding interaction contexts from frequent to long-tail items. We propose PACERec, an ID-free progressive adaptation framework that incorporates preceding interaction contexts into semantic representation adaptation by learning a shared velocity field from items with sufficient interactions via frequency-weighted flow matching. Experiments on three real-world datasets across three sequential backbones demonstrate consistent gains in both overall and long-tail recommendation.",
       "zh": ""
     },
-    "publishedAt": "2025-10-02",
-    "preprintUpdatedAt": "2026-02-10",
-    "doi": "",
-    "primaryCategory": "cs.CL"
+    "citations": {
+      "count": 0,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    }
+  },
+  {
+    "id": "do-ai-personas-grow-2026",
+    "title": "Do AI Personas Grow? Analyzing and Benchmarking Personality Evolution in LLM Agents After Life Events",
+    "authors": "Ming Wang, Peidong Wang, Xiaocui Yang, Daling Wang, Shi Feng, Fiona Fui-Hoon Nah, Ee-Peng Lim",
+    "venue": "arXiv preprint arXiv:2608.06485",
+    "venueShort": "Working paper",
+    "year": 2026,
+    "category": "working",
+    "status": "preprint",
+    "pinned": false,
+    "badges": [
+      "First author",
+      "Personality evolution"
+    ],
+    "arxivId": "2608.06485",
+    "publishedAt": "2026-08-06",
+    "doi": "10.48550/arXiv.2608.06485",
+    "primaryCategory": "cs.CL",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.06485",
+      "pdf": "https://arxiv.org/pdf/2608.06485",
+      "code": "https://github.com/sci-m-wang/BFI-Adapt"
+    },
+    "abstract": {
+      "en": "Personality-conditioned LLM agents (PC-Agents) are increasingly used in emotional support, social simulation, and role-playing, motivating lifelong agents whose personality evolves plausibly as they experience life events. We study event-induced personality change after 11 major life events using the Big Five traits as a psychometric anchor and interpret the trajectories against longitudinal human personality psychology. Across four diagnostic axes, PC-Agents show measurable trait shifts at similar rates for event-trait pairs with and without documented human change directions, while shift magnitudes usually fall below human effect-size ranges and persona-level dispersion is compressed three- to four-fold relative to human samples. We introduce BFI-Adapt, a reusable benchmark for scoring the directional fidelity of event-induced personality change across 14 models, showing that current PC-Agents simulate the mean of human personality dynamics rather than its shape.",
+      "zh": ""
+    },
+    "citations": {
+      "count": 3,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    }
+  },
+  {
+    "id": "c4-cross-concept-2026",
+    "title": "Can MLLMs Decode the Creative Leap? Introducing C4 for Cross-Concept Understanding",
+    "authors": "Ming Wang, Yuqing Zhang, Tingna Xie, Xiangju Li, Xiaocui Yang, Daling Wang, Shi Feng, Yifei Zhang",
+    "venue": "arXiv preprint arXiv:2608.06501",
+    "venueShort": "Working paper",
+    "year": 2026,
+    "category": "working",
+    "status": "preprint",
+    "pinned": false,
+    "badges": [
+      "First author",
+      "Cross-concept creativity"
+    ],
+    "arxivId": "2608.06501",
+    "publishedAt": "2026-08-06",
+    "doi": "10.48550/arXiv.2608.06501",
+    "primaryCategory": "cs.AI",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.06501",
+      "pdf": "https://arxiv.org/pdf/2608.06501",
+      "code": "https://github.com/sci-m-wang/C4"
+    },
+    "abstract": {
+      "en": "Cross-concept understanding is a core cognitive capacity underlying receptive creativity, enabling a perceiver to recover intended meaning from non-obvious conceptual relations. We introduce C4, a cognition-inspired evaluation framework for Chengyu-based Cross-Concept Creativity that operationalizes item construction as cross-concept encoding along bridge paths and model inference as cross-concept decoding. Using this framework, we build C4-Eval (184 synthetic items and 37 human-created figures across five task settings, yielding 884 primary answer-recovery cases). Across ten evaluated MLLMs, the strongest closed models reach 50.7% and 48.0% primary accuracy while open-source models remain substantially lower, exposing a persistent gap in decoding creatively encoded meaning.",
+      "zh": ""
+    },
+    "citations": {
+      "count": 0,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    }
+  },
+  {
+    "id": "beyond-feeling-better-2026",
+    "title": "Beyond Feeling Better: Capability-Sustaining Emotional Dialogue as a Longitudinal Research Paradigm",
+    "authors": "Ming Wang, Jiaqi Wu Young, Wenfang Wu, Daling Wang, Shi Feng",
+    "venue": "arXiv preprint arXiv:2607.27851",
+    "venueShort": "Working paper",
+    "year": 2026,
+    "category": "working",
+    "status": "preprint",
+    "pinned": false,
+    "badges": [
+      "First author",
+      "Emotional dialogue"
+    ],
+    "arxivId": "2607.27851",
+    "publishedAt": "2026-07-30",
+    "doi": "10.48550/arXiv.2607.27851",
+    "primaryCategory": "cs.CL",
+    "links": {
+      "paper": "https://arxiv.org/abs/2607.27851",
+      "pdf": "https://arxiv.org/pdf/2607.27851",
+      "code": "https://github.com/sci-m-wang/CSED"
+    },
+    "abstract": {
+      "en": "Effective emotional support over sustained use should strengthen users' capacities for emotion regulation, coping, self-endorsed decisions, and social connection across the interaction lifecycle. We propose capability-sustaining emotional dialogue (CSED) as a longitudinal research paradigm organized around repeated use, non-use, transition, and termination. In a PRISMA-ScR-guided audit of 60 system-building papers, 95% pursue short-term relief goals, none evaluates capability or longitudinal outcomes, and only one addresses dependency, autonomy, or termination risk. Across 300 ESConv supporter turns, generic suggestions account for 22.0% compared with 4.0% reappraisal, 6.7% self-efficacy support, and 0.3% boundary behavior. We formulate an illustrative process model linking latent user capability to six design commitments, four evaluation timescales, and lifecycle governance constraints.",
+      "zh": ""
+    },
+    "citations": {
+      "count": 0,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    }
   },
   {
     "id": "mental-patient-simulators-2026",
@@ -494,12 +562,12 @@
       "code": ""
     },
     "citations": {
-      "count": 1,
+      "count": 2,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "Patient simulation is essential for developing and evaluating mental health dialogue systems. As most existing approaches rely on snapshot-style prompts with limited profile information, homogeneous behaviors and incoherent disease progression in multi-turn interactions have become key chellenges. In this work, we propose DEPROFILE, a data-grounded patient simulation framework that constructs unified, multi-source patient profiles by integrating demographic attributes, standardized clinical symptoms, counseling dialogues, and longitudinal life-event histories from real-world data. We further introduce a Chain-of-Change agent to transform noisy longitudinal records into structured, temporally grounded memory representations for simulation. Experiments across multiple large language model (LLM) backbones show that with more comprehensive profile constructed by DEPROFILE, the dialogue realism, behavioral diversity, and event richness have consistently improved and exceed state-of-the-art baselines, highlighting the importance of grounding patient simulation in verifiable longitudinal evidence.",
+      "en": "Patient simulation is essential for developing and evaluating mental health dialogue systems. As most existing approaches rely on snapshot-style prompts with limited profile information, homogeneous behaviors and incoherent disease progression in multi-turn interactions have become key challenges. In this work, we propose DEPROFILE, a data-grounded patient simulation framework that constructs unified, multi-source patient profiles by integrating demographic attributes, standardized clinical symptoms, counseling dialogues, and longitudinal life-event histories from real-world data. We further introduce a Chain-of-Change agent to transform noisy longitudinal records into structured, temporally grounded memory representations for simulation. Experiments across multiple large language model (LLM) backbones show that DEPROFILE consistently improves dialogue realism, behavioral diversity, and event richness over existing baselines.",
       "zh": ""
     },
     "publishedAt": "2026-03-24",
@@ -528,12 +596,12 @@
       "code": ""
     },
     "citations": {
-      "count": 2,
+      "count": 6,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "Large language models (LLMs) have achieved impressive performance across natural language tasks and are increasingly deployed in real-world applications. Despite extensive safety alignment efforts, recent studies show that such alignment is often shallow and remains vulnerable to jailbreak attacks. Existing defense mechanisms, including decoding-based constraints and post-hoc content detectors, struggle against sophisticated jailbreaks, often intervening robust detection or excessively degrading model utility. In this work, we examine the decoding process of LLMs and make a key observation: even when successfully jailbroken, models internally exhibit latent safety-related signals during generation. However, these signals are overridden by the model's drive for fluent continuation, preventing timely self-correction or refusal. Building on this observation, we propose a simple yet effective approach that explicitly surfaces and leverages these latent safety signals for early detection of unsafe content during decoding. Experiments across diverse jailbreak attacks demonstrate that our approach significantly enhances safety, while maintaining low over-refusal rates on benign inputs and preserving response quality. Our results suggest that activating intrinsic safety-awareness during decoding offers a promising and complementary direction for defending against jailbreak attacks. Code is available at: https://github.com/zyz13590/SafeProbing.",
+      "en": "Large language models (LLMs) have achieved strong performance across natural language tasks and are increasingly deployed in real-world applications. Despite extensive safety alignment efforts, recent studies show that such alignment is often shallow and remains vulnerable to jailbreak attacks. Examining the decoding process of LLMs reveals a key observation: even when successfully jailbroken, models internally exhibit latent safety-related signals during generation, which are overridden by the drive for fluent continuation. Building on this observation, we propose an approach that surfaces and uses these latent safety signals for early detection of unsafe content during decoding. Experiments across diverse jailbreak attacks show substantial safety gains while keeping over-refusal low on benign inputs and preserving response quality.",
       "zh": ""
     },
     "publishedAt": "2026-01-15",
@@ -542,10 +610,43 @@
     "primaryCategory": "cs.AI"
   },
   {
+    "id": "repair-2025",
+    "title": "REPAIR: Robust Editing via Progressive Adaptive Intervention and Reintegration",
+    "authors": "Y. Wang, Ming Wang, H. Song, W. Huang, C. Wang, Y. Xie, X. Ran",
+    "venue": "arXiv preprint arXiv:2510.01879",
+    "venueShort": "Working paper",
+    "year": 2025,
+    "category": "working",
+    "status": "preprint",
+    "pinned": false,
+    "badges": [
+      "Model editing"
+    ],
+    "arxivId": "2510.01879",
+    "links": {
+      "paper": "https://arxiv.org/abs/2510.01879",
+      "pdf": "https://arxiv.org/pdf/2510.01879",
+      "code": "https://github.com/sci-m-wang/REPAIR"
+    },
+    "citations": {
+      "count": 4,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    },
+    "abstract": {
+      "en": "Post-training for large language models (LLMs) is constrained by the high cost of acquiring new knowledge or correcting errors and by unintended side effects from retraining. We introduce REPAIR (Robust Editing via Progressive Adaptive Intervention and Reintegration), a lifelong editing framework designed for precise, low-cost model updates that preserve non-target knowledge. REPAIR mitigates the instability and conflicts of large-scale sequential edits through a closed-loop feedback mechanism coupled with dynamic memory management, frequent knowledge fusion, and locality guards. Experiments show that REPAIR improves editing accuracy by 10% to 30% across multiple model families while significantly reducing knowledge forgetting.",
+      "zh": ""
+    },
+    "publishedAt": "2025-10-02",
+    "preprintUpdatedAt": "2026-02-10",
+    "doi": "",
+    "primaryCategory": "cs.CL"
+  },
+  {
     "id": "model-merging-survey-2025",
     "title": "Scaling Intelligence Through Model Merging: A Comprehensive Survey",
     "authors": "Z. Wang, Y. Liu, Y. Luo, Ming Wang, Z. Song, S. Feng, X. Yang, D. Lin, D. Wang, et al.",
-    "venue": "Authorea Preprints",
+    "venue": "TechRxiv Preprint (2025)",
     "venueShort": "Working paper",
     "year": 2025,
     "category": "working",
@@ -557,15 +658,117 @@
     ],
     "arxivId": "",
     "links": {
-      "paper": "https://scholar.google.com/citations?user=dcqk_mMAAAAJ",
+      "paper": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:ULOm3_A8WrAC",
       "pdf": "",
       "code": ""
     },
     "citations": {
-      "count": 0,
+      "count": 3,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     }
+  },
+  {
+    "id": "langgpt-2024",
+    "title": "LangGPT: Rethinking Structured Reusable Prompt Design Framework for LLMs from the Programming Language",
+    "authors": "Ming Wang, Yuanzhong Liu, Xiaoyu Liang, Songlian Li, Yijie Huang, Xiaoming Zhang, Sijia Shen, Chaofeng Guan, et al.",
+    "venue": "arXiv preprint arXiv:2402.16929",
+    "venueShort": "Working paper",
+    "year": 2024,
+    "category": "working",
+    "status": "preprint",
+    "pinned": true,
+    "badges": [
+      "First author",
+      "Prompt design"
+    ],
+    "arxivId": "2402.16929",
+    "links": {
+      "paper": "https://arxiv.org/abs/2402.16929",
+      "pdf": "https://arxiv.org/pdf/2402.16929",
+      "code": "https://github.com/langgptai/LangGPT"
+    },
+    "citations": {
+      "count": 55,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    },
+    "abstract": {
+      "en": "Formulating high-quality prompts to instruct LLMs reliably remains a challenge for non-AI experts. Existing prompt engineering guides offer scattered optimization principles or empirically dependent prompt optimizers without a structured design template, resulting in high learning costs and low reusability. Inspired by structured reusable programming languages, we propose LangGPT, a dual-layer prompt design framework with a clear normative structure and modular extensions for migration and reuse. Experiments and user studies from the online community show that LangGPT improves both response quality and prompt reusability.",
+      "zh": ""
+    },
+    "publishedAt": "2024-02-26",
+    "preprintUpdatedAt": "2024-06-29",
+    "doi": "",
+    "primaryCategory": "cs.SE"
+  },
+  {
+    "id": "hirag-2024",
+    "title": "Hierarchical Retrieval-Augmented Generation Model with Rethink for Multi-hop Question Answering",
+    "authors": "Xiaoming Zhang*, Ming Wang*, Xiaocui Yang*, Daling Wang, Shi Feng, Yifei Zhang",
+    "venue": "arXiv preprint arXiv:2408.11875",
+    "venueShort": "Working paper",
+    "year": 2024,
+    "category": "working",
+    "status": "preprint",
+    "pinned": false,
+    "badges": [
+      "Co-first author",
+      "RAG"
+    ],
+    "arxivId": "2408.11875",
+    "links": {
+      "paper": "https://arxiv.org/abs/2408.11875",
+      "pdf": "https://arxiv.org/pdf/2408.11875",
+      "code": ""
+    },
+    "citations": {
+      "count": 30,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    },
+    "abstract": {
+      "en": "Multi-hop Question Answering (QA) requires integrating multiple pieces of evidence across documents, yet existing systems face outdated knowledge, context length limits, and accuracy-quantity trade-offs. We propose HiRAG, a Hierarchical Retrieval-Augmented Generation Model with Rethink composed of Decomposer, Definer, Retriever, Filter, and Summarizer modules. HiRAG combines sparse document-level retrieval with dense chunk-level retrieval and introduces single-candidate retrieval alongside two new corpora, Indexed Wikicorpus and Profile Wikicorpus. Experiments across four datasets demonstrate strong gains over baseline methods.",
+      "zh": ""
+    },
+    "publishedAt": "2024-08-20",
+    "preprintUpdatedAt": "2024-08-20",
+    "doi": "",
+    "primaryCategory": "cs.CL"
+  },
+  {
+    "id": "minstrel-2024",
+    "title": "Minstrel: Structural Prompt Generation with Multi-Agents Coordination for Non-AI Experts",
+    "authors": "Ming Wang, Yuanzhong Liu, Xiaoyu Liang, Yijie Huang, Daling Wang, Xiaocui Yang, Sijia Shen, Shi Feng, et al.",
+    "venue": "arXiv preprint arXiv:2409.13449",
+    "venueShort": "Working paper",
+    "year": 2024,
+    "category": "working",
+    "status": "preprint",
+    "pinned": false,
+    "badges": [
+      "First author",
+      "Multi-agent"
+    ],
+    "arxivId": "2409.13449",
+    "links": {
+      "paper": "https://arxiv.org/abs/2409.13449",
+      "pdf": "https://arxiv.org/pdf/2409.13449",
+      "code": "https://github.com/langgptai/Minstrel"
+    },
+    "citations": {
+      "count": 11,
+      "source": "Google Scholar",
+      "updatedAt": "2026-12-14"
+    },
+    "abstract": {
+      "en": "Writing high-quality structured prompts remains difficult for non-AI experts. Building on the LangGPT structural prompt framework, we introduce Minstrel, a multi-agent system with reflection that automates structural prompt generation across coordinated working groups. Experiments, case studies, and community user surveys show that structural prompts generated by Minstrel significantly improve LLM performance while lowering the barrier to iterative prompt authoring.",
+      "zh": ""
+    },
+    "publishedAt": "2024-09-20",
+    "preprintUpdatedAt": "2024-09-20",
+    "doi": "",
+    "primaryCategory": "cs.CL"
   },
   {
     "id": "rocar-2023",
@@ -578,6 +781,7 @@
     "status": "preprint",
     "pinned": false,
     "badges": [
+      "First author",
       "LLM evaluation"
     ],
     "arxivId": "2307.15997",
@@ -589,10 +793,10 @@
     "citations": {
       "count": 0,
       "source": "Google Scholar",
-      "updatedAt": "2026-07-20"
+      "updatedAt": "2026-12-14"
     },
     "abstract": {
-      "en": "Large language models (LLMs) have received increasing attention. However, due to the complexity of its capabilities, how to rationally evaluate the capabilities of LLMs is still a task to be solved. We propose the RoCar method, which utilizes the defined basic schemas to randomly construct a task graph and generates natural language evaluation tasks based on the task graph to evaluate the reasoning and memory abilities of LLMs respectively. Due to the very large randomness of the task construction process, it is possible to ensure that none of the LLMs to be tested has directly learned the evaluation tasks, guaranteeing the fairness of the evaluation method.",
+      "en": "Evaluating the reasoning and memory capabilities of large language models fairly remains difficult because static benchmarks risk training-data contamination. We propose RoCar, an evaluation method that randomly constructs task graphs from defined schemas and generates natural language evaluation tasks to probe LLM reasoning and memory separately. The high randomness of graph construction ensures that evaluated models have not directly encountered the test instances.",
       "zh": ""
     },
     "publishedAt": "2023-07-29",

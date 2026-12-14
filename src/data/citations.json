@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-08-08T09:19:02.664Z",
+  "generatedAt": "2026-12-14T06:05:00.000Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.3.1"
@@ -10,110 +10,138 @@
     "provider": "scholar",
     "authorId": "dcqk_mMAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=dcqk_mMAAAAJ",
-    "fetchedAt": "2026-08-08T09:18:54.317Z"
+    "fetchedAt": "2026-12-14T06:05:00.000Z"
   },
   "metrics": {
-    "citations": 696,
-    "hIndex": 8,
-    "i10Index": 7,
-    "paperCount": 20
+    "citations": 940,
+    "hIndex": 9,
+    "i10Index": 9,
+    "paperCount": 25
   },
   "period": {
-    "mode": "weekly",
-    "startedAt": "2026-08-02T16:05:17.484Z",
-    "citationDelta": 6
+    "mode": "manual",
+    "startedAt": "2026-08-08T09:18:54.317Z",
+    "citationDelta": 244
   },
   "papers": [
     {
       "id": "dcqk_mMAAAAJ:zYLM7Y9cAGgC",
       "title": "Is mamba effective for time series forecasting?",
-      "citations": 476,
-      "delta": 5,
+      "citations": 654,
+      "delta": 178,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:zYLM7Y9cAGgC"
     },
     {
       "id": "dcqk_mMAAAAJ:roLk4NBRz8UC",
       "title": "MM-InstructEval: Zero-Shot Evaluation of (Multimodal) Large Language Models on Multimodal Reasoning Tasks",
-      "citations": 66,
-      "delta": 1,
+      "citations": 73,
+      "delta": 7,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:roLk4NBRz8UC"
     },
     {
       "id": "dcqk_mMAAAAJ:5nxA0vEk-isC",
       "title": "LangGPT: Rethinking structured reusable prompt design framework for LLMs from the programming language",
-      "citations": 50,
-      "delta": 0,
+      "citations": 55,
+      "delta": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:5nxA0vEk-isC"
     },
     {
       "id": "dcqk_mMAAAAJ:4TOpqqG69KYC",
       "title": "Annaagent: Dynamic evolution agent system with multi-session memory for realistic seeker simulation",
-      "citations": 23,
-      "delta": 0,
+      "citations": 40,
+      "delta": 17,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:4TOpqqG69KYC"
     },
     {
       "id": "dcqk_mMAAAAJ:YsMSGLbcyi4C",
       "title": "Hierarchical Retrieval-Augmented Generation Model with Rethink for Multi-hop Question Answering",
-      "citations": 23,
-      "delta": 0,
+      "citations": 30,
+      "delta": 7,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:YsMSGLbcyi4C"
     },
     {
       "id": "dcqk_mMAAAAJ:hqOjcs7Dif8C",
       "title": "Sentiment triplet extraction with multi-view contrastive learning",
-      "citations": 14,
-      "delta": 0,
+      "citations": 15,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:hqOjcs7Dif8C"
     },
     {
       "id": "dcqk_mMAAAAJ:Tyk-4Ss8FVUC",
       "title": "FEEL: a framework for evaluating emotional support capability with large language models",
-      "citations": 13,
-      "delta": 0,
+      "citations": 14,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:Tyk-4Ss8FVUC"
     },
     {
       "id": "dcqk_mMAAAAJ:8k81kl-MbHgC",
       "title": "Minstrel: Structural Prompt Generation with Multi-Agents Coordination for Non-AI Experts",
-      "citations": 8,
-      "delta": 0,
+      "citations": 11,
+      "delta": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:8k81kl-MbHgC"
     },
     {
       "id": "dcqk_mMAAAAJ:_FxGoFyzp5QC",
       "title": "Llm-based empathetic response through psychologist-agent debate",
-      "citations": 8,
-      "delta": 0,
+      "citations": 11,
+      "delta": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:_FxGoFyzp5QC"
     },
     {
       "id": "dcqk_mMAAAAJ:UebtZRa9Y70C",
       "title": "Language models as continuous self-evolving data engineers",
-      "citations": 6,
-      "delta": 0,
+      "citations": 9,
+      "delta": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:UebtZRa9Y70C"
-    },
-    {
-      "id": "dcqk_mMAAAAJ:WF5omc3nYNoC",
-      "title": "Generative Link Tree: A Counterfactual Explanation Generation Approach with High Data Fidelity",
-      "citations": 2,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:WF5omc3nYNoC"
     },
     {
       "id": "dcqk_mMAAAAJ:YOwf2qJgpHMC",
       "title": "Defending large language models against jailbreak attacks via in-decoding safety-awareness probing",
-      "citations": 2,
-      "delta": 0,
+      "citations": 6,
+      "delta": 4,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:YOwf2qJgpHMC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:dhFuZR0502QC",
+      "title": "A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities",
+      "citations": 4,
+      "delta": 4,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:dhFuZR0502QC"
     },
     {
       "id": "dcqk_mMAAAAJ:Zph67rFs4hoC",
       "title": "Repair: Robust editing via progressive adaptive intervention and reintegration",
-      "citations": 2,
-      "delta": 0,
+      "citations": 4,
+      "delta": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:Zph67rFs4hoC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:qUcmZB5y_30C",
+      "title": "Do AI personas grow? Analyzing and benchmarking personality evolution in LLM agents after life events",
+      "citations": 3,
+      "delta": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:qUcmZB5y_30C"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:ULOm3_A8WrAC",
+      "title": "Scaling Intelligence Through Model Merging: A Comprehensive Survey",
+      "citations": 3,
+      "delta": 3,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:ULOm3_A8WrAC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:ZeXyd9-uunAC",
+      "title": "GenPT: Beyond Self-Report for Reliable LLM Psychometrics via Generative Projective Testing",
+      "citations": 2,
+      "delta": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:ZeXyd9-uunAC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:QIV2ME_5wuYC",
+      "title": "Synthetic or Authentic? Building Mental Patient Simulators from Longitudinal Evidence",
+      "citations": 2,
+      "delta": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:QIV2ME_5wuYC"
     },
     {
       "id": "dcqk_mMAAAAJ:_kc_bZDykSQC",
@@ -123,11 +151,46 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:_kc_bZDykSQC"
     },
     {
-      "id": "dcqk_mMAAAAJ:QIV2ME_5wuYC",
-      "title": "Synthetic or Authentic? Building Mental Patient Simulators from Longitudinal Evidence",
-      "citations": 1,
+      "id": "dcqk_mMAAAAJ:WF5omc3nYNoC",
+      "title": "Generative Link Tree: A Counterfactual Explanation Generation Approach with High Data Fidelity",
+      "citations": 2,
       "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:QIV2ME_5wuYC"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:WF5omc3nYNoC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:mB3voiENLucC",
+      "title": "Can Agents Keep Up with Time? An Empirical Analysis of Temporal Adaptation After a Conversational Hiatus",
+      "citations": 0,
+      "delta": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:mB3voiENLucC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:hFOr9nPyWt4C",
+      "title": "Can Agents Relive Past Experiences? Diagnosing Event-Affect Decoupling in Affective-Episodic Retrospection",
+      "citations": 0,
+      "delta": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:hFOr9nPyWt4C"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:-f6ydRqryjwC",
+      "title": "PACERec: Progressive Adaptation of LLM Item Embeddings with Collaborative Evidence for Recommendation",
+      "citations": 0,
+      "delta": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:-f6ydRqryjwC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:hC7cP41nSMkC",
+      "title": "Can MLLMs Decode the Creative Leap? Introducing C4 for Cross-Concept Understanding",
+      "citations": 0,
+      "delta": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:hC7cP41nSMkC"
+    },
+    {
+      "id": "dcqk_mMAAAAJ:IWHjjKOFINEC",
+      "title": "Beyond Feeling Better: Capability-Sustaining Emotional Dialogue as a Longitudinal Research Paradigm",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:IWHjjKOFINEC"
     },
     {
       "id": "dcqk_mMAAAAJ:0EnyYjriUFMC",
@@ -135,34 +198,6 @@
       "citations": 0,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:0EnyYjriUFMC"
-    },
-    {
-      "id": "dcqk_mMAAAAJ:IWHjjKOFINEC",
-      "title": "Beyond Feeling Better: Capability-Sustaining Emotional Dialogue as a Longitudinal Research Paradigm",
-      "citations": 0,
-      "delta": null,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:IWHjjKOFINEC"
-    },
-    {
-      "id": "dcqk_mMAAAAJ:ULOm3_A8WrAC",
-      "title": "Scaling Intelligence Through Model Merging: A Comprehensive Survey",
-      "citations": 0,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:ULOm3_A8WrAC"
-    },
-    {
-      "id": "dcqk_mMAAAAJ:ZeXyd9-uunAC",
-      "title": "GenPT: Beyond Self-Report for Reliable LLM Psychometrics via Generative Projective Testing",
-      "citations": 0,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:ZeXyd9-uunAC"
-    },
-    {
-      "id": "dcqk_mMAAAAJ:dhFuZR0502QC",
-      "title": "A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities",
-      "citations": 0,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dcqk_mMAAAAJ&pagesize=100&citation_for_view=dcqk_mMAAAAJ:dhFuZR0502QC"
     }
   ],
   "trend": [
@@ -277,6 +312,10 @@
     {
       "at": "2026-08-03T23:05:17.481Z",
       "citations": 696
+    },
+    {
+      "at": "2026-12-14T06:05:00.000Z",
+      "citations": 940
     }
   ]
 }

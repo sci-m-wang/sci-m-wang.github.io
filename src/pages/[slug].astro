@@ -57,19 +57,24 @@ const academicService = profile.activities.filter((item) => item.type === "acade
 const volunteerService = profile.activities.filter((item) => ["volunteer", "outreach"].includes(item.type));
 const newsUpdates = profile.news.filter((item) => item.kind !== "Media");
 const mediaCoverage = profile.news.filter((item) => item.kind === "Media");
-const pageTitle = `${section.title.en} · Ming Wang`;
+const pageTitle = `${section.title.en} · ${profile.name}`;
 ---
 
 <BaseLayout title={pageTitle} description={section.intro.en}>
   <div class="site-shell">
     <SiteNav activeSlug={section.slug} />
     <main id="main" class="subpage-shell">
+      <header class="archive-header" id="top">
+        <LocalText en={section.title.en} zh={section.title.zh} as="h1" />
+        <LocalText en={section.intro.en} zh={section.intro.zh} as="p" />
+      </header>
+
       {section.template === "publications" && (
         <div class="page-content">
           <section class="page-section page-section--records" aria-labelledby="publication-list-title">
             <header class="page-section__heading page-section__heading--toolbar reveal">
               <div>
-                <p class="section-heading__index">Complete record</p>
+                <p class="section-heading__index"><LocalText en="Complete record" zh="完整记录" /></p>
                 <LocalText en="Research outputs" zh="研究成果" as="h2" id="publication-list-title" />
               </div>
               <p class="publication-source"><LocalText en={`Google Scholar citations · updated ${citationUpdatedAt}`} zh={`Google Scholar 引用量 · 更新于 ${citationUpdatedAt}`} /></p>
@@ -77,7 +82,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
             {pinnedPublications.length > 0 && (
               <section class="pinned-publications reveal" data-publication-group aria-labelledby="pinned-publications-title">
                 <header class="pinned-group__heading">
-                  <div><span aria-hidden="true">⌖</span><p class="section-heading__index">Pinned / 置顶</p></div>
+                  <div><span aria-hidden="true">⌖</span><p class="section-heading__index"><LocalText en="Pinned" zh="置顶" /></p></div>
                   <LocalText en="Selected work" zh="重点论文" as="h3" id="pinned-publications-title" />
                 </header>
                 <div class="record-stack">
@@ -100,7 +105,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
             </div>
             <footer class="publication-page-footer reveal">
               <p><strong data-publication-count>{publications.length}</strong> <LocalText en="items shown" zh="条记录" /></p>
-              <a href={profile.links.scholar} target="_blank" rel="noreferrer">Google Scholar ↗</a>
+              {profile.links.scholar && <a href={profile.links.scholar} target="_blank" rel="noreferrer">Google Scholar ↗</a>}
             </footer>
           </section>
         </div>
@@ -109,10 +114,10 @@ const pageTitle = `${section.title.en} · Ming Wang`;
       {section.template === "funding" && (
         <div class="page-content page-content--funding">
           <section class="page-section page-section--records">
-            <header class="page-section__heading reveal"><p class="section-heading__index">01 / Funded research</p><LocalText en="Funding" zh="科研资助" as="h2" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="01 / Funded research" zh="01 / 科研资助" /></p><LocalText en="Funding" zh="科研资助" as="h2" /></header>
             <div class="record-stack">
               {profile.funding.map((item, index) => (
-                <ExpandableRecord index={index} eyebrow={`${item.role.en} · ${item.period}`} title={item.displayTitle} meta={item.funder} label="funding project">
+                <ExpandableRecord index={index} eyebrow={`${item.role.en} · ${item.period}`} title={item.displayTitle} meta={item.funder} stat={item.amount ? { value: item.amount, label: "funding" } : null} label="funding project">
                   <div class="project-detail"><LocalText en={item.role.en} zh={item.role.zh} as="h3" /><p>{item.funder}</p>{item.amount && <strong>{item.amount}</strong>}<p>{item.period}</p></div>
                 </ExpandableRecord>
               ))}
@@ -121,12 +126,12 @@ const pageTitle = `${section.title.en} · Ming Wang`;
 
           <section class="page-section page-section--records">
             <header class="page-section__heading page-section__heading--toolbar reveal">
-              <div><p class="section-heading__index">02 / Systems & open source</p><LocalText en="Projects" zh="研究与开源项目" as="h2" /></div>
+              <div><p class="section-heading__index"><LocalText en="02 / Systems & open source" zh="02 / 系统与开源" /></p><LocalText en="Projects" zh="研究与开源项目" as="h2" /></div>
               {projectStarsUpdatedAt && <p class="publication-source"><LocalText en={`GitHub Stars · updated ${projectStarsUpdatedAt}`} zh={`GitHub Stars · 更新于 ${projectStarsUpdatedAt}`} /></p>}
             </header>
             <div class="record-stack">
               {sortedProjects.map((project, index) => (
-                <ExpandableRecord index={index} eyebrow={`${project.pinned ? "PINNED · " : ""}${project.role.en}${project.period ? ` · ${project.period}` : ""}`} title={project.title} meta={project.role.zh} stat={project.stars?.updatedAt ? { value: project.stars.count, label: "GitHub Stars" } : null} label="project">
+                <ExpandableRecord index={index} eyebrow={`${project.pinned ? "PINNED · " : ""}${project.role.en}${project.period ? ` · ${project.period}` : ""}`} title={project.title} meta={project.stars?.repository || ""} stat={project.stars?.updatedAt ? { value: project.stars.count, label: "GitHub Stars" } : null} label="project">
                   <div class="project-detail">
                     <LocalText en={project.role.en} zh={project.role.zh} as="h3" />
                     <LocalText en={project.description.en} zh={project.description.zh} as="p" />
@@ -145,7 +150,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
       {section.template === "experience" && (
         <div class="page-content page-content--experience">
           <section class="page-section">
-            <header class="page-section__heading reveal"><p class="section-heading__index">01 / Formation</p><LocalText en="Education" zh="教育背景" as="h2" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="01 / Formation" zh="01 / 教育" /></p><LocalText en="Education" zh="教育背景" as="h2" /></header>
             <div class="timeline-list timeline-list--page">
               {educationExperience.map((item, index) => (
                 <article class="timeline-item reveal">
@@ -153,7 +158,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
                   <LocalText en={item.period.en} zh={item.period.zh} as="p" class="timeline-item__period" />
                   <div>
                     <LocalText en={item.title.en} zh={item.title.zh} as="h3" />
-                    <p>{item.organization} / {item.organizationZh}</p>
+                    <LocalText en={item.organization} zh={item.organizationZh || item.organization} as="p" class="timeline-item__org" />
                     <LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" />
                   </div>
                   {item.url && <a class="timeline-item__link" href={item.url} target="_blank" rel="noreferrer">↗</a>}
@@ -164,13 +169,18 @@ const pageTitle = `${section.title.en} · Ming Wang`;
 
           {workExperience.length > 0 && (
             <section class="page-section">
-              <header class="page-section__heading reveal"><p class="section-heading__index">02 / Appointments</p><LocalText en="Work" zh="正式工作" as="h2" /></header>
+              <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="02 / Appointments" zh="02 / 工作" /></p><LocalText en="Work" zh="正式工作" as="h2" /></header>
               <div class="timeline-list timeline-list--page">
                 {workExperience.map((item, index) => (
                   <article class="timeline-item reveal">
                     <span class="timeline-item__number">{String(index + 1).padStart(2, "0")}</span>
                     <LocalText en={item.period.en} zh={item.period.zh} as="p" class="timeline-item__period" />
-                    <div><LocalText en={item.title.en} zh={item.title.zh} as="h3" /><p>{item.organization} / {item.organizationZh}</p><LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" /></div>
+                    <div>
+                      <LocalText en={item.title.en} zh={item.title.zh} as="h3" />
+                      <LocalText en={item.organization} zh={item.organizationZh || item.organization} as="p" class="timeline-item__org" />
+                      <LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" />
+                    </div>
+                    {item.url && <a class="timeline-item__link" href={item.url} target="_blank" rel="noreferrer">↗</a>}
                   </article>
                 ))}
               </div>
@@ -178,13 +188,17 @@ const pageTitle = `${section.title.en} · Ming Wang`;
           )}
 
           <section class="page-section">
-            <header class="page-section__heading reveal"><p class="section-heading__index">{workExperience.length > 0 ? "03" : "02"} / Exchange</p><LocalText en="Exchange & internships" zh="交流与实习" as="h2" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index">{workExperience.length > 0 ? "03" : "02"} / <LocalText en="Exchange" zh="交流" /></p><LocalText en="Exchange & internships" zh="交流与实习" as="h2" /></header>
             <div class="timeline-list timeline-list--page timeline-list--exchange">
               {exchangeExperience.map((item, index) => (
                 <article class="timeline-item reveal">
                   <span class="timeline-item__number">{String(index + 1).padStart(2, "0")}</span>
                   <LocalText en={item.period.en} zh={item.period.zh} as="p" class="timeline-item__period" />
-                  <div><LocalText en={item.title.en} zh={item.title.zh} as="h3" /><p>{item.organization} / {item.organizationZh}</p><LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" /></div>
+                  <div>
+                    <LocalText en={item.title.en} zh={item.title.zh} as="h3" />
+                    <LocalText en={item.organization} zh={item.organizationZh || item.organization} as="p" class="timeline-item__org" />
+                    <LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" />
+                  </div>
                   {item.url && <a class="timeline-item__link" href={item.url} target="_blank" rel="noreferrer">↗</a>}
                 </article>
               ))}
@@ -197,14 +211,14 @@ const pageTitle = `${section.title.en} · Ming Wang`;
         <div class="page-content page-content--awards">
           <section class="page-section" aria-labelledby="awards-title">
             <header class="page-section__heading reveal">
-              <p class="section-heading__index">Recognition</p>
+              <p class="section-heading__index"><LocalText en="Recognition" zh="荣誉" /></p>
               <LocalText en="Awards & honours" zh="奖项与荣誉" as="h2" id="awards-title" />
             </header>
 
             {pinnedAwards.length > 0 && (
               <section class="award-pins reveal" aria-labelledby="award-pins-title">
                 <header class="pinned-group__heading pinned-group__heading--awards">
-                  <div><span aria-hidden="true">⌖</span><p class="section-heading__index">Pinned / 置顶</p></div>
+                  <div><span aria-hidden="true">⌖</span><p class="section-heading__index"><LocalText en="Pinned" zh="置顶" /></p></div>
                   <LocalText en="Selected recognition" zh="重点荣誉" as="h3" id="award-pins-title" />
                 </header>
                 <div class="award-pins__grid">
@@ -245,13 +259,13 @@ const pageTitle = `${section.title.en} · Ming Wang`;
       {section.template === "service" && (
         <div class="page-content page-content--service">
           <section class="page-section">
-            <header class="page-section__heading reveal"><p class="section-heading__index">01 / Speaking</p><LocalText en="Talks" zh="讲座与报告" as="h2" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="01 / Speaking" zh="01 / 报告" /></p><LocalText en="Talks" zh="讲座与报告" as="h2" /></header>
             <div class="timeline-list timeline-list--page service-talk-list">
               {talks.map((item, index) => (
                 <article class="timeline-item reveal">
                   <span class="timeline-item__number">{String(index + 1).padStart(2, "0")}</span>
                   <p class="timeline-item__period">{item.period}</p>
-                  <div><h3>{item.title}</h3><p>{item.organization}</p><LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" /></div>
+                  <div><h3>{item.title}</h3><p class="timeline-item__org">{item.organization}</p><LocalText en={item.description.en} zh={item.description.zh} as="p" class="timeline-item__detail" /></div>
                   {item.url && <a class="timeline-item__link" href={item.url} target="_blank" rel="noreferrer">↗</a>}
                 </article>
               ))}
@@ -259,7 +273,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
           </section>
 
           <section class="page-section">
-            <header class="page-section__heading reveal"><p class="section-heading__index">02 / Community</p><LocalText en="Service & outreach" zh="学术与志愿服务" as="h2" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="02 / Community" zh="02 / 社区" /></p><LocalText en="Service & outreach" zh="学术与志愿服务" as="h2" /></header>
             <div class="service-grid">
               <section class="service-panel reveal" aria-labelledby="academic-service-title">
                 <header><span>01</span><LocalText en="Academic & professional" zh="学术与专业服务" as="h3" id="academic-service-title" /></header>
@@ -270,7 +284,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
               <section class="service-panel service-panel--volunteer reveal" aria-labelledby="volunteer-service-title">
                 <header><span>02</span><LocalText en="Volunteer & public engagement" zh="志愿与公众交流" as="h3" id="volunteer-service-title" /></header>
                 {volunteerService.map((item) => (
-                  <article><p>{item.period || "—"}</p><h4>{item.title}</h4><strong>{item.organization}</strong><LocalText en={item.description.en} zh={item.description.zh} as="p" /></article>
+                  <article><p>{item.period || "-"}</p><h4>{item.title}</h4><strong>{item.organization}</strong><LocalText en={item.description.en} zh={item.description.zh} as="p" /></article>
                 ))}
               </section>
             </div>
@@ -281,16 +295,21 @@ const pageTitle = `${section.title.en} · Ming Wang`;
       {section.template === "news" && (
         <div class="page-content page-content--news-media">
           <section class="page-section" aria-labelledby="news-list-title">
-            <header class="page-section__heading reveal"><p class="section-heading__index">01 / Chronology</p><LocalText en="Recent updates" zh="近期动态" as="h2" id="news-list-title" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="01 / Chronology" zh="01 / 动态" /></p><LocalText en="Recent updates" zh="近期动态" as="h2" id="news-list-title" /></header>
             <div class="news-list news-list--page reveal">
               {newsUpdates.map((item) => (
-                <article class="news-item"><span class="news-item__date">{item.date}</span><span class="news-item__kind">{item.kind}</span><LocalText en={item.title.en} zh={item.title.zh} as="h3" />{item.url ? <a href={item.url} target="_blank" rel="noreferrer">↗</a> : <span aria-hidden="true">•</span>}</article>
+                <article class="news-item">
+                  <span class="news-item__date">{item.date}</span>
+                  <span class="news-item__kind">{item.kind}</span>
+                  <LocalText en={item.title.en} zh={item.title.zh} as="h3" />
+                  {item.url ? <a href={item.url} target={item.url.startsWith("http") ? "_blank" : undefined} rel={item.url.startsWith("http") ? "noreferrer" : undefined}>↗</a> : <span aria-hidden="true">•</span>}
+                </article>
               ))}
             </div>
           </section>
 
           <section class="page-section" aria-labelledby="media-coverage-title">
-            <header class="page-section__heading reveal"><p class="section-heading__index">02 / Archive</p><LocalText en="Media coverage" zh="媒体报道" as="h2" id="media-coverage-title" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="02 / Archive" zh="02 / 媒体" /></p><LocalText en="Media coverage" zh="媒体报道" as="h2" id="media-coverage-title" /></header>
             <div class="media-grid">
               {mediaCoverage.map((item, index) => (
                 <a class="media-card reveal" data-media-id={item.id} href={item.url} target="_blank" rel="noreferrer">
@@ -314,7 +333,7 @@ const pageTitle = `${section.title.en} · Ming Wang`;
       {section.template === "collection" && (
         <div class="page-content">
           <section class="page-section page-section--records">
-            <header class="page-section__heading reveal"><p class="section-heading__index">Collection</p><LocalText en={section.title.en} zh={section.title.zh} as="h2" /></header>
+            <header class="page-section__heading reveal"><p class="section-heading__index"><LocalText en="Collection" zh="自定义栏目" /></p><LocalText en={section.title.en} zh={section.title.zh} as="h2" /></header>
             <div class="record-stack">
               {section.entries.length ? [...section.entries].sort((a, b) => Number(b.pinned) - Number(a.pinned)).map((entry, index) => (
                 <ExpandableRecord index={index} eyebrow={`${entry.pinned ? "PINNED · " : ""}${entry.eyebrow || entry.period || ""}`} title={entry.title} meta={entry.meta || entry.venue || ""} citation={entry.citations ?? null} label="entry">

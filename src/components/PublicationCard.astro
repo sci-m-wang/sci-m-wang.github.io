@@ -1,5 +1,6 @@
 ---
 import LocalText from "./LocalText.astro";
+import { profile } from "../data/content";
 
 interface Publication {
   id: string;
@@ -31,7 +32,7 @@ const { publication: pub, index } = Astro.props as Props;
 const dialogId = `publication-${pub.id}`;
 const titleId = `${dialogId}-title`;
 const abstractId = `${dialogId}-abstract`;
-const authorParts = pub.authors.split("Ming Wang");
+const authorParts = profile.name ? pub.authors.split(profile.name) : [pub.authors];
 const abstract = typeof pub.abstract === "string"
   ? { en: pub.abstract, zh: pub.abstract }
   : { en: pub.abstract?.en || "", zh: pub.abstract?.zh || pub.abstract?.en || "" };
@@ -48,6 +49,7 @@ const statusLabels: Record<string, { en: string; zh: string }> = {
 };
 const categoryLabel = categoryLabels[pub.category] || { en: pub.category, zh: pub.category };
 const statusLabel = statusLabels[pub.status] || { en: pub.status, zh: pub.status };
+const venueLabel = pub.venueShort.includes(String(pub.year)) ? pub.venueShort : `${pub.venueShort} · ${pub.year}`;
 ---
 
 <article class="publication-record" data-publication data-category={pub.category} data-status={pub.status}>
@@ -60,20 +62,20 @@ const statusLabel = statusLabels[pub.status] || { en: pub.status, zh: pub.status
   >
     <span class="record-card__index">{String(index + 1).padStart(2, "0")}</span>
     <span class="record-card__summary">
-      <span class="record-card__eyebrow">{pub.pinned && <span class="record-card__pin"><LocalText en="Pinned" zh="置顶" /></span>}{pub.venueShort} · {pub.year}{pub.badges[0] ? ` · ${pub.badges[0]}` : ""}</span>
+      <span class="record-card__eyebrow">{pub.pinned && <span class="record-card__pin"><LocalText en="Pinned" zh="置顶" /></span>}{venueLabel}{pub.badges[0] ? ` · ${pub.badges[0]}` : ""}</span>
       <strong>{pub.title}</strong>
       <small>{pub.venue}</small>
     </span>
-    <span class="record-card__citation"><b>{pub.citations.count}</b><small>citations</small></span>
+    <span class="record-card__citation"><b>{pub.citations.count}</b><small><LocalText en="citations" zh="引用" /></small></span>
     <span class="publication-trigger__action"><LocalText en="Details" zh="详情" /><span aria-hidden="true">↗</span></span>
   </button>
 
   <dialog class="publication-modal" id={dialogId} aria-labelledby={titleId} aria-describedby={abstract.en ? abstractId : undefined}>
     <div class="publication-modal__frame">
       <header class="publication-modal__header">
-        <p>{String(index + 1).padStart(2, "0")} / {pub.venueShort} · {pub.year}</p>
+        <p>{String(index + 1).padStart(2, "0")} / {venueLabel}</p>
         <button type="button" class="publication-modal__close" data-publication-close aria-label="Close publication details / 关闭论文详情">
-          <span class="lang lang--en">Close</span><span class="lang lang--zh">关闭</span><span aria-hidden="true">×</span>
+          <LocalText en="Close" zh="关闭" /><span aria-hidden="true">×</span>
         </button>
       </header>
 
@@ -85,7 +87,7 @@ const statusLabel = statusLabels[pub.status] || { en: pub.status, zh: pub.status
           <h2 id={titleId}>{pub.title}</h2>
           <p class="publication-modal__authors">
             {authorParts.map((part, partIndex) => (
-              <>{part}{partIndex < authorParts.length - 1 && <strong>Ming Wang</strong>}</>
+              <>{part}{partIndex < authorParts.length - 1 && <strong>{profile.name}</strong>}</>
             ))}
           </p>
 
@@ -111,7 +113,7 @@ const statusLabel = statusLabels[pub.status] || { en: pub.status, zh: pub.status
             {pub.links.paper && <a href={pub.links.paper} target="_blank" rel="noreferrer">Paper ↗</a>}
             {pub.links.pdf && <a href={pub.links.pdf} target="_blank" rel="noreferrer">PDF ↓</a>}
             {pub.links.code && <a href={pub.links.code} target="_blank" rel="noreferrer">Code ↗</a>}
-            <a href="https://scholar.google.com/citations?user=dcqk_mMAAAAJ" target="_blank" rel="noreferrer">Google Scholar ↗</a>
+            {profile.links.scholar && <a href={profile.links.scholar} target="_blank" rel="noreferrer">Google Scholar ↗</a>}
           </div>
         </aside>
       </div>

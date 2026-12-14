@@ -11,8 +11,8 @@
       "zh": "论文发表"
     },
     "intro": {
-      "en": "Peer-reviewed papers, preprints, and working papers. Citation counts refresh weekly from Google Scholar.",
-      "zh": "同行评议论文、预印本与工作论文。引用量每周从 Google Scholar 自动更新。"
+      "en": "Peer-reviewed papers, preprints, and working papers, with citation snapshots synced from Google Scholar.",
+      "zh": "同行评议论文、预印本与工作论文，附 Google Scholar 引用量快照。"
     },
     "template": "publications",
     "order": 1,
@@ -51,8 +51,8 @@
       "zh": "个人经历"
     },
     "intro": {
-      "en": "Education, formal appointments, academic exchanges, and internships.",
-      "zh": "教育背景、正式工作、学术交流与实习经历。"
+      "en": "Education, research visits, teaching, and internships.",
+      "zh": "教育背景、联合培养、教学与实习经历。"
     },
     "template": "experience",
     "order": 3,

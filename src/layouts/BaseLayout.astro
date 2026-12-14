@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { profile } from "../data/content";
 
 export interface Props {
   title?: string;
@@ -9,36 +10,32 @@ export interface Props {
 }
 
 const {
-  title = "Ming Wang · Machine Psychology & Human–AI Alignment",
-  description = "Academic homepage of Ming Wang, a Ph.D. candidate studying machine psychology, LLM psychometrics, persona simulation, and human–AI alignment.",
+  title = `${profile.name} · ${profile.kicker.en}`,
+  description = profile.bio.en,
   noindex = false,
   secureEditor = false,
 } = Astro.props;
 
+const theme = ["minimal", "editorial"].includes(profile.theme) ? profile.theme : "minimal";
+const themeColor = theme === "editorial" ? "#f2efe8" : "#fbfbf9";
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Ming Wang",
-  alternateName: "王明",
+  name: profile.name,
+  alternateName: profile.nameZh,
   url: "https://sci-m-wang.github.io",
   image: "https://sci-m-wang.github.io/profile.jpg",
-  email: "mailto:sci.m.wang@gmail.com",
-  jobTitle: "Ph.D. Candidate in Computer Science",
-  affiliation: [
-    { "@type": "CollegeOrUniversity", name: "Northeastern University" },
-    { "@type": "CollegeOrUniversity", name: "Singapore Management University" },
-  ],
-  sameAs: [
-    "https://scholar.google.com/citations?user=dcqk_mMAAAAJ",
-    "https://github.com/sci-m-wang",
-    "https://orcid.org/0000-0001-8406-5677",
-  ],
+  email: `mailto:${profile.email}`,
+  jobTitle: profile.role.en,
+  affiliation: profile.affiliations.map((item) => ({ "@type": "CollegeOrUniversity", name: item.name })),
+  sameAs: [profile.links.scholar, profile.links.github, profile.links.orcid].filter(Boolean),
   knowsAbout: [
     "Machine Psychology",
     "LLM Psychometrics",
     "Persona Modeling",
     "Human-AI Alignment",
+    "AI-Driven Mental Health",
     "Long-Term Memory",
     "Multi-Agent Systems",
   ],
@@ -46,11 +43,11 @@ const personSchema = {
 ---
 
 <!doctype html>
-<html lang="en" data-language="en">
+<html lang="en" data-language="en" data-theme={theme}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f2efe8" />
+    <meta name="theme-color" content={themeColor} />
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     {secureEditor && (
@@ -71,7 +68,7 @@ const personSchema = {
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://sci-m-wang.github.io/og-archive.png" />
     <title>{title}</title>
-    {!noindex && <script is:inline type="application/ld+json" set:html={JSON.stringify(personSchema)}></script>}
+    {!noindex && <script is:inline type="application/ld+json" set:html={JSON.stringify(personSchema).replace(/</g, "\\u003c")}></script>}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
