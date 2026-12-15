@@ -1081,6 +1081,23 @@
   ],
   "news": [
     {
+      "id": "liaosu-forum-prize-news",
+      "date": "2026",
+      "kind": "Award",
+      "displayTitle": "",
+      "source": "",
+      "title": {
+        "en": "GenPT Wins First Prize for Oral Presentation at the Liaoning-Jiangsu Graduate Student Academic Innovation Forum",
+        "zh": "GenPT 获得辽苏研究生学术创新论坛口头报告一等奖"
+      },
+      "summary": {
+        "en": "",
+        "zh": ""
+      },
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "t-col-aaai-2027",
       "date": "2026.11",
       "kind": "Publication",
