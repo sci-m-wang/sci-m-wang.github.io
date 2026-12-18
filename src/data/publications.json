@@ -738,23 +738,24 @@
   },
   {
     "id": "minstrel-2024",
-    "title": "Minstrel: Structural Prompt Generation with Multi-Agents Coordination for Non-AI Experts",
-    "authors": "Ming Wang, Yuanzhong Liu, Xiaoyu Liang, Yijie Huang, Daling Wang, Xiaocui Yang, Sijia Shen, Shi Feng, et al.",
-    "venue": "arXiv preprint arXiv:2409.13449",
-    "venueShort": "Working paper",
+    "title": "Let Minstrel Tell Your Story: Reconstructing Character Profiles from Descriptions for Role Playing",
+    "authors": "Ming Wang, Yiqun Zhang, Daling Wang, Shi Feng",
+    "venue": "The Fifteenth International Conference on Learning Representations",
+    "venueShort": "ICLR 2027",
     "year": 2024,
-    "category": "working",
-    "status": "preprint",
-    "pinned": false,
+    "category": "first",
+    "status": "accepted",
+    "pinned": true,
     "badges": [
       "First author",
-      "Multi-agent"
+      "Unconventional Profile",
+      "Role-playing"
     ],
     "arxivId": "2409.13449",
     "links": {
       "paper": "https://arxiv.org/abs/2409.13449",
       "pdf": "https://arxiv.org/pdf/2409.13449",
-      "code": "https://github.com/langgptai/Minstrel"
+      "code": "https://github.com/sci-m-wang/Minstrel"
     },
     "citations": {
       "count": 11,
