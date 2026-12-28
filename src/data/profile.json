@@ -53,14 +53,14 @@
     },
     {
       "id": "stars",
-      "value": "788",
+      "value": "792",
       "label": {
         "en": "personal-project stars",
         "zh": "个人项目 Stars"
       },
       "note": {
-        "en": "51.5k across 34 contributed repositories · updated 2026-12-21",
-        "zh": "外部贡献 34 个仓库 · 合计 51.5k Stars · 更新于 2026-12-21"
+        "en": "51.6k across 34 contributed repositories · updated 2026-12-28",
+        "zh": "外部贡献 34 个仓库 · 合计 51.6k Stars · 更新于 2026-12-28"
       }
     },
     {
@@ -481,9 +481,9 @@
       },
       "pinned": true,
       "stars": {
-        "count": 12802,
+        "count": 12817,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "langgptai/LangGPT"
       }
     },
@@ -507,7 +507,7 @@
       "stars": {
         "count": 335,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "sci-m-wang/OpenCE"
       }
     },
@@ -531,7 +531,7 @@
       "stars": {
         "count": 101,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "sci-m-wang/AnnaAgent"
       }
     },
@@ -555,7 +555,7 @@
       "stars": {
         "count": 151,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "langgptai/Minstrel"
       }
     },
@@ -579,7 +579,7 @@
       "stars": {
         "count": 0,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "kinamind/Desk-IX"
       }
     },
@@ -603,7 +603,7 @@
       "stars": {
         "count": 0,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "kinamind/annapod"
       }
     },
@@ -627,7 +627,7 @@
       "stars": {
         "count": 0,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "sci-m-wang/live-vitae"
       }
     },
@@ -651,7 +651,7 @@
       "stars": {
         "count": 2,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "sci-m-wang/T-COL"
       }
     },
@@ -675,7 +675,7 @@
       "stars": {
         "count": 31,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "declare-lab/MM-InstructEval"
       }
     },
@@ -699,7 +699,7 @@
       "stars": {
         "count": 98,
         "source": "GitHub",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-28",
         "repository": "NEU-DataMining/PICA"
       }
     }
@@ -1372,12 +1372,12 @@
   ],
   "githubContributions": {
     "source": "GitHub public contribution graph and merged pull requests",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "repositories": [
       {
         "repository": "ultraworkers/claw-code",
         "owner": "ultraworkers",
-        "stars": 194220,
+        "stars": 194006,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1389,7 +1389,7 @@
       {
         "repository": "different-ai/openwork",
         "owner": "different-ai",
-        "stars": 24838,
+        "stars": 24904,
         "commitContributions": 0,
         "pullRequestContributions": 2,
         "mergedPullRequestContributions": 0,
@@ -1401,7 +1401,7 @@
       {
         "repository": "EleutherAI/lm-evaluation-harness",
         "owner": "EleutherAI",
-        "stars": 14717,
+        "stars": 14769,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1413,7 +1413,7 @@
       {
         "repository": "NevaMind-AI/memU",
         "owner": "NevaMind-AI",
-        "stars": 14683,
+        "stars": 14695,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1425,7 +1425,7 @@
       {
         "repository": "langgptai/LangGPT",
         "owner": "langgptai",
-        "stars": 12802,
+        "stars": 12817,
         "commitContributions": 5,
         "pullRequestContributions": 4,
         "mergedPullRequestContributions": 3,
@@ -1437,7 +1437,7 @@
       {
         "repository": "dataabc/weiboSpider",
         "owner": "dataabc",
-        "stars": 9782,
+        "stars": 9781,
         "commitContributions": 2,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1449,7 +1449,7 @@
       {
         "repository": "ccfddl/ccf-deadlines",
         "owner": "ccfddl",
-        "stars": 9660,
+        "stars": 9682,
         "commitContributions": 1,
         "pullRequestContributions": 2,
         "mergedPullRequestContributions": 1,
@@ -1462,7 +1462,7 @@
       {
         "repository": "open-compass/opencompass",
         "owner": "open-compass",
-        "stars": 7710,
+        "stars": 7728,
         "commitContributions": 0,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 0,
@@ -1474,7 +1474,7 @@
       {
         "repository": "EvolvingLMMs-Lab/lmms-eval",
         "owner": "EvolvingLMMs-Lab",
-        "stars": 4534,
+        "stars": 4541,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1486,7 +1486,7 @@
       {
         "repository": "open-compass/VLMEvalKit",
         "owner": "open-compass",
-        "stars": 4521,
+        "stars": 4528,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1534,7 +1534,7 @@
       {
         "repository": "exsinger-hub/Sivia",
         "owner": "exsinger-hub",
-        "stars": 425,
+        "stars": 428,
         "commitContributions": 0,
         "pullRequestContributions": 3,
         "mergedPullRequestContributions": 0,
@@ -1583,7 +1583,7 @@
       {
         "repository": "ecnu-sea/SEA",
         "owner": "ecnu-sea",
-        "stars": 92,
+        "stars": 91,
         "commitContributions": 1,
         "pullRequestContributions": 1,
         "mergedPullRequestContributions": 1,
@@ -1641,7 +1641,7 @@
       {
         "repository": "MLNLP-World/CiteBeat",
         "owner": "MLNLP-World",
-        "stars": 10,
+        "stars": 12,
         "commitContributions": 25,
         "pullRequestContributions": 0,
         "mergedPullRequestContributions": 0,
