@@ -677,7 +677,7 @@
     "year": 2024,
     "category": "working",
     "status": "preprint",
-    "pinned": true,
+    "pinned": false,
     "badges": [
       "First author",
       "Prompt design"
