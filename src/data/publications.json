@@ -202,7 +202,7 @@
     "year": 2025,
     "category": "coauthor",
     "status": "published",
-    "pinned": true,
+    "pinned": false,
     "badges": [
       "Multimodal evaluation"
     ],
