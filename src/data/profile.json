@@ -1234,23 +1234,6 @@
       "url": ""
     },
     {
-      "id": "annaagent-acl",
-      "date": "2025",
-      "kind": "Publication",
-      "displayTitle": "",
-      "source": "",
-      "title": {
-        "en": "AnnaAgent published at Findings of ACL 2025",
-        "zh": "AnnaAgent 发表于 Findings of ACL 2025"
-      },
-      "summary": {
-        "en": "",
-        "zh": ""
-      },
-      "image": "",
-      "url": "https://arxiv.org/abs/2506.00551"
-    },
-    {
       "id": "neu-doctoral-salon-2024",
       "date": "2024.03.19",
       "kind": "Media",
